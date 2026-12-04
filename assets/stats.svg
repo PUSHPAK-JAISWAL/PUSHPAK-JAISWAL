@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="245" viewBox="0 0 420 245" role="img" aria-label="Pushpak's GitHub Stats">
+<title>Pushpak's GitHub Stats</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1b27"/><stop offset="1" stop-color="#16161f"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#70a5fd"/><stop offset="1" stop-color="#bf91f3"/></linearGradient>
+</defs>
+<style>
+  text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+  .t{font-size:17px;font-weight:700;fill:url(#ac)}
+  .l{font-size:13px;fill:#a9b1d6}
+  .v{font-size:14px;font-weight:700;fill:#38bdae}
+  .fade{animation:fade .7s ease backwards}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) backwards}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  
+</style>
+<rect x=".5" y=".5" width="419" height="244" rx="10" fill="url(#bg)" stroke="#2f3350"/>
+<text x="22" y="32" class="t">Pushpak's GitHub Stats</text>
+<g class="fade" style="animation-delay:0ms"><circle cx="30" cy="57" r="4.5" fill="#e3b341"/><text x="46" y="62" class="l">Total stars earned</text><text x="398" y="62" class="v" text-anchor="end">25</text></g>
+<g class="fade" style="animation-delay:90ms"><circle cx="30" cy="82" r="4.5" fill="#38bdae"/><text x="46" y="87" class="l">Commits (past year)</text><text x="398" y="87" class="v" text-anchor="end">7.6k</text></g>
+<g class="fade" style="animation-delay:180ms"><circle cx="30" cy="107" r="4.5" fill="#bf91f3"/><text x="46" y="112" class="l">Pull requests</text><text x="398" y="112" class="v" text-anchor="end">326</text></g>
+<g class="fade" style="animation-delay:270ms"><circle cx="30" cy="132" r="4.5" fill="#8a5bff"/><text x="46" y="137" class="l">Merged pull requests</text><text x="398" y="137" class="v" text-anchor="end">305</text></g>
+<g class="fade" style="animation-delay:360ms"><circle cx="30" cy="157" r="4.5" fill="#f7768e"/><text x="46" y="162" class="l">Issues opened</text><text x="398" y="162" class="v" text-anchor="end">268</text></g>
+<g class="fade" style="animation-delay:450ms"><circle cx="30" cy="182" r="4.5" fill="#70a5fd"/><text x="46" y="187" class="l">Code reviews (past year)</text><text x="398" y="187" class="v" text-anchor="end">225</text></g>
+<g class="fade" style="animation-delay:540ms"><circle cx="30" cy="207" r="4.5" fill="#ff9e64"/><text x="46" y="212" class="l">Public repositories</text><text x="398" y="212" class="v" text-anchor="end">84</text></g>
+</svg>
