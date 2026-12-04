@@ -1,0 +1,1395 @@
+{
+  "alg": "ed25519",
+  "keyId": "197498a7",
+  "payload": {
+    "schema": 1,
+    "scoringVersion": "1.2.0",
+    "mode": "deep",
+    "login": "PUSHPAK-JAISWAL",
+    "githubId": 149317014,
+    "name": "Pushpak Jaiswal",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/149317014?u=1f086c14c610bcf8746141a62a6476db6172c08b&v=4",
+    "profileUrl": "https://github.com/PUSHPAK-JAISWAL",
+    "location": "INDIA",
+    "profile": {
+      "bio": null,
+      "company": "@TechAmigo2k25",
+      "website": "https://pushpak-jaiswal.github.io/portfolio-website/",
+      "followers": 30,
+      "following": 24,
+      "publicRepos": 84,
+      "orgs": [],
+      "topOwn": [
+        {
+          "repo": "PUSHPAK-JAISWAL/AgroML-Hub",
+          "stars": 4,
+          "description": "AgroML-Hub is a comparative machine learning platform for agricultural datasets (mushroom, forest, and seeds) featuring Random Forest, XGBoo",
+          "language": "Jupyter Notebook"
+        },
+        {
+          "repo": "PUSHPAK-JAISWAL/OSS-Proof",
+          "stars": 3,
+          "description": "Verifiable open source contribution grades for developers. Badge and certificate for your GitHub profile, no database, built on GitHub Actio",
+          "language": "JavaScript"
+        },
+        {
+          "repo": "PUSHPAK-JAISWAL/ML_LAB",
+          "stars": 3,
+          "description": "ML Lab is a comprehensive learning repository containing practical machine learning implementations, algorithm tutorials, data processing sc",
+          "language": "Jupyter Notebook"
+        },
+        {
+          "repo": "PUSHPAK-JAISWAL/Eye-Controlled-Mouse",
+          "stars": 3,
+          "description": "A hands-free PC mouse that translates smoothed head-gaze movement into cursor position and uses single-eye blinks for reliable left and righ",
+          "language": "HTML"
+        },
+        {
+          "repo": "PUSHPAK-JAISWAL/DBATU-CP",
+          "stars": 2,
+          "description": "This repository consists of Archive of DBATU COMPETITIVE PROGRAMMING LAB solution in multiple languages making with CI/CD PIPELINE  to a Web",
+          "language": "HTML"
+        },
+        {
+          "repo": "PUSHPAK-JAISWAL/CyberMaze-3D",
+          "stars": 1,
+          "description": "This is the GAME to make people go out of there houses and Touch some grass ",
+          "language": "Kotlin"
+        }
+      ]
+    },
+    "activity": {
+      "commitsLastYear": 1516,
+      "prsLastYear": 224,
+      "reviewsLastYear": 225,
+      "issuesLastYear": 188,
+      "privateLastYear": 6124,
+      "reviewsGiven": 166,
+      "issuesOpened": 52
+    },
+    "country": "India",
+    "countryCode": "IN",
+    "accountCreatedAt": "2023-10-29T15:14:59Z",
+    "issuedAt": "2026-12-04T06:15:36.664Z",
+    "score": 65.1,
+    "grade": "B",
+    "gradeLabel": "Solid",
+    "breakdown": {
+      "impact": 32.7,
+      "breadth": 18.9,
+      "consistency": 7.8,
+      "trust": 5.7
+    },
+    "counts": {
+      "mergedFound": 79,
+      "outsideOwnRepos": 79,
+      "sampled": 79,
+      "counted": 60,
+      "selfMerged": 19,
+      "unverifiable": 0,
+      "repos": 23,
+      "activeMonths24": 7,
+      "orgs": 0,
+      "truncated": false,
+      "foundProjects": 23,
+      "partial": false
+    },
+    "languages": [
+      {
+        "name": "Java",
+        "weight": 47.1,
+        "share": 44.1,
+        "prs": 38,
+        "repos": 11,
+        "own": 4,
+        "color": "#b07219"
+      },
+      {
+        "name": "Python",
+        "weight": 22.5,
+        "share": 21.1,
+        "prs": 16,
+        "repos": 9,
+        "own": 2,
+        "color": "#3572A5"
+      },
+      {
+        "name": "TypeScript",
+        "weight": 8.6,
+        "share": 8,
+        "prs": 3,
+        "repos": 3,
+        "own": 9,
+        "color": "#3178c6"
+      },
+      {
+        "name": "V",
+        "weight": 7.3,
+        "share": 6.9,
+        "prs": 5,
+        "repos": 2,
+        "own": 2,
+        "color": "#4f87c4"
+      },
+      {
+        "name": "Jupyter Notebook",
+        "weight": 5.2,
+        "share": 4.8,
+        "prs": 3,
+        "repos": 1,
+        "own": 2,
+        "color": "#DA5B0B"
+      },
+      {
+        "name": "HTML",
+        "weight": 4.6,
+        "share": 4.3,
+        "prs": 0,
+        "repos": 0,
+        "own": 10,
+        "color": "#e34c26"
+      },
+      {
+        "name": "JavaScript",
+        "weight": 3.6,
+        "share": 3.3,
+        "prs": 1,
+        "repos": 1,
+        "own": 3,
+        "color": "#f1e05a"
+      },
+      {
+        "name": "CSS",
+        "weight": 1.8,
+        "share": 1.7,
+        "prs": 0,
+        "repos": 0,
+        "own": 1,
+        "color": "#663399"
+      },
+      {
+        "name": "C++",
+        "weight": 1.5,
+        "share": 1.5,
+        "prs": 1,
+        "repos": 1,
+        "own": 1,
+        "color": "#f34b7d"
+      },
+      {
+        "name": "C",
+        "weight": 1.2,
+        "share": 1.2,
+        "prs": 0,
+        "repos": 0,
+        "own": 1,
+        "color": "#555555"
+      },
+      {
+        "name": "Kotlin",
+        "weight": 1,
+        "share": 1,
+        "prs": 0,
+        "repos": 0,
+        "own": 2,
+        "color": "#A97BFF"
+      },
+      {
+        "name": "Shell",
+        "weight": 0.9,
+        "share": 0.8,
+        "prs": 0,
+        "repos": 0,
+        "own": 1,
+        "color": "#89e051"
+      },
+      {
+        "name": "MDX",
+        "weight": 0.7,
+        "share": 0.6,
+        "prs": 0,
+        "repos": 0,
+        "own": 0,
+        "color": "#fcb32c"
+      },
+      {
+        "name": "TeX",
+        "weight": 0.3,
+        "share": 0.3,
+        "prs": 0,
+        "repos": 0,
+        "own": 1,
+        "color": "#3D6117"
+      },
+      {
+        "name": "Go",
+        "weight": 0.3,
+        "share": 0.2,
+        "prs": 0,
+        "repos": 0,
+        "own": 0,
+        "color": "#00ADD8"
+      },
+      {
+        "name": "Verilog",
+        "weight": 0.1,
+        "share": 0.1,
+        "prs": 0,
+        "repos": 0,
+        "own": 0,
+        "color": "#b2b7f8"
+      }
+    ],
+    "lastMergedAt": "2026-11-24T22:55:17Z",
+    "repos": [
+      {
+        "repo": "ckan/ckan",
+        "stars": 5172,
+        "language": "Python",
+        "class": "external",
+        "prs": 1,
+        "lines": 2,
+        "first": "2026-09-29T13:07:54Z",
+        "last": "2026-09-29T13:07:54Z",
+        "ownerType": "Organization",
+        "description": "CKAN is an open-source DMS (data management system) for powering data hubs and data portals. CKAN makes it easy to publish, share and use da",
+        "license": "NOASSERTION",
+        "forks": 2126,
+        "list": [
+          {
+            "number": 9560,
+            "title": "chore: changed accepts from accpets",
+            "url": "https://github.com/ckan/ckan/pull/9560",
+            "mergedAt": "2026-09-29T13:07:54Z",
+            "mergedBy": "wardi",
+            "lines": 2
+          }
+        ]
+      },
+      {
+        "repo": "lingdojo/kana-dojo",
+        "stars": 3960,
+        "language": "TypeScript",
+        "class": "external",
+        "prs": 1,
+        "lines": 29,
+        "first": "2026-09-26T05:43:34Z",
+        "last": "2026-09-26T05:43:34Z",
+        "ownerType": "Organization",
+        "description": "Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginn",
+        "license": "AGPL-3.0",
+        "forks": 4068,
+        "list": [
+          {
+            "number": 31004,
+            "title": "content: add new common mistake",
+            "url": "https://github.com/lingdojo/kana-dojo/pull/31004",
+            "mergedAt": "2026-09-26T05:43:34Z",
+            "mergedBy": "tentoumushii",
+            "lines": 29
+          }
+        ]
+      },
+      {
+        "repo": "IBM/AssetOpsBench",
+        "stars": 2563,
+        "language": "Python",
+        "class": "external",
+        "prs": 3,
+        "lines": 357,
+        "first": "2025-08-15T04:13:30Z",
+        "last": "2025-09-23T03:10:09Z",
+        "ownerType": "Organization",
+        "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for In",
+        "license": "Apache-2.0",
+        "forks": 381,
+        "list": [
+          {
+            "number": 54,
+            "title": "Fixed Git pull and Git Clone issues for windows",
+            "url": "https://github.com/IBM/AssetOpsBench/pull/54",
+            "mergedAt": "2025-09-23T03:10:09Z",
+            "mergedBy": "DhavalRepo18",
+            "lines": 0
+          },
+          {
+            "number": 26,
+            "title": "Added validation and general scenarios class using pydantic",
+            "url": "https://github.com/IBM/AssetOpsBench/pull/26",
+            "mergedAt": "2025-08-21T13:20:20Z",
+            "mergedBy": "DhavalRepo18",
+            "lines": 144
+          },
+          {
+            "number": 24,
+            "title": "Added MetaData",
+            "url": "https://github.com/IBM/AssetOpsBench/pull/24",
+            "mergedAt": "2025-08-15T04:13:30Z",
+            "mergedBy": "DhavalRepo18",
+            "lines": 213
+          }
+        ]
+      },
+      {
+        "repo": "jonathanwvd/awesome-industrial-datasets",
+        "stars": 655,
+        "language": null,
+        "class": "external",
+        "prs": 1,
+        "lines": 51480,
+        "first": "2025-08-12T10:18:19Z",
+        "last": "2025-08-12T10:18:19Z",
+        "ownerType": "User",
+        "description": "A curated collection of public industrial datasets.",
+        "license": "NOASSERTION",
+        "forks": 93,
+        "list": [
+          {
+            "number": 5,
+            "title": "Added LLM Centric FailureSensorIQ dataset",
+            "url": "https://github.com/jonathanwvd/awesome-industrial-datasets/pull/5",
+            "mergedAt": "2025-08-12T10:18:19Z",
+            "mergedBy": "jonathanwvd",
+            "lines": 51480
+          }
+        ]
+      },
+      {
+        "repo": "ghostmkg/dsa-code",
+        "stars": 340,
+        "language": "C++",
+        "class": "external",
+        "prs": 1,
+        "lines": 247,
+        "first": "2025-10-06T05:02:25Z",
+        "last": "2025-10-06T05:02:25Z",
+        "ownerType": "User",
+        "description": null,
+        "license": "MIT",
+        "forks": 804,
+        "list": [
+          {
+            "number": 500,
+            "title": "Create mergeSort1.java",
+            "url": "https://github.com/ghostmkg/dsa-code/pull/500",
+            "mergedAt": "2025-10-06T05:02:25Z",
+            "mergedBy": "ghostmkg",
+            "lines": 247
+          }
+        ]
+      },
+      {
+        "repo": "ghostmkg/Learning-Stories-Repository",
+        "stars": 155,
+        "language": "Python",
+        "class": "external",
+        "prs": 1,
+        "lines": 15,
+        "first": "2025-10-05T15:55:22Z",
+        "last": "2025-10-05T15:55:22Z",
+        "ownerType": "User",
+        "description": null,
+        "license": null,
+        "forks": 341,
+        "list": [
+          {
+            "number": 109,
+            "title": "Create PUSHPAK-JAISWAL.md",
+            "url": "https://github.com/ghostmkg/Learning-Stories-Repository/pull/109",
+            "mergedAt": "2025-10-05T15:55:22Z",
+            "mergedBy": "ghostmkg",
+            "lines": 15
+          }
+        ]
+      },
+      {
+        "repo": "TanbirRamim/open-source-radar",
+        "stars": 68,
+        "language": "JavaScript",
+        "class": "external",
+        "prs": 1,
+        "lines": 54,
+        "first": "2026-10-11T14:48:34Z",
+        "last": "2026-10-11T14:48:34Z",
+        "ownerType": "User",
+        "description": "Good first issues you can start today: unclaimed beginner issues from active open source projects, by language and topic, refreshed every 12",
+        "license": "MIT",
+        "forks": 145,
+        "list": [
+          {
+            "number": 106,
+            "title": "json helper tests",
+            "url": "https://github.com/TanbirRamim/open-source-radar/pull/106",
+            "mergedAt": "2026-10-11T14:48:34Z",
+            "mergedBy": "TanbirRamim",
+            "lines": 54
+          }
+        ]
+      },
+      {
+        "repo": "Tuntii/viltrum",
+        "stars": 54,
+        "language": "V",
+        "class": "external",
+        "prs": 4,
+        "lines": 342,
+        "first": "2026-10-16T14:15:24Z",
+        "last": "2026-11-16T01:15:08Z",
+        "ownerType": "User",
+        "description": "A web framework for V that owns the wire: its own HTTP/1.1, HTTP/2, WebSocket and TLS 1.3 engine, one epoll worker per CPU, no allocation pe",
+        "license": "MIT",
+        "forks": 4,
+        "list": [
+          {
+            "number": 131,
+            "title": "feat: added examples/todo_api",
+            "url": "https://github.com/Tuntii/viltrum/pull/131",
+            "mergedAt": "2026-11-16T01:15:08Z",
+            "mergedBy": "Tuntii",
+            "lines": 219
+          },
+          {
+            "number": 130,
+            "title": "chore/unit-test-http2",
+            "url": "https://github.com/Tuntii/viltrum/pull/130",
+            "mergedAt": "2026-11-12T23:14:11Z",
+            "mergedBy": "Tuntii",
+            "lines": 89
+          },
+          {
+            "number": 66,
+            "title": "fix(test): fix parser fuzz double-eval crash and add non-Linux engine stubs (#64)",
+            "url": "https://github.com/Tuntii/viltrum/pull/66",
+            "mergedAt": "2026-10-17T18:11:15Z",
+            "mergedBy": "Tuntii",
+            "lines": 19
+          },
+          {
+            "number": 62,
+            "title": "chore: format V sources and enforce formatting in CI",
+            "url": "https://github.com/Tuntii/viltrum/pull/62",
+            "mergedAt": "2026-10-16T14:15:24Z",
+            "mergedBy": "Tuntii",
+            "lines": 15
+          }
+        ]
+      },
+      {
+        "repo": "intel/dokimi",
+        "stars": 44,
+        "language": "Python",
+        "class": "external",
+        "prs": 1,
+        "lines": 4,
+        "first": "2026-11-13T21:10:51Z",
+        "last": "2026-11-13T21:10:51Z",
+        "ownerType": "Organization",
+        "description": "Dokimi (Greek δοκιμή, \"test, proof\") measures whether a skill, MCP doc source, agent profile or repository guidance actually helps a coding ",
+        "license": "Apache-2.0",
+        "forks": 13,
+        "list": [
+          {
+            "number": 693,
+            "title": "test(pid_state): poll describe until child execs before asserting cmd…",
+            "url": "https://github.com/intel/dokimi/pull/693",
+            "mergedAt": "2026-11-13T21:10:51Z",
+            "mergedBy": "napetrov",
+            "lines": 4
+          }
+        ]
+      },
+      {
+        "repo": "johnSamilin/solo",
+        "stars": 22,
+        "language": "TypeScript",
+        "class": "external",
+        "prs": 1,
+        "lines": 66,
+        "first": "2026-09-26T10:45:28Z",
+        "last": "2026-09-26T10:45:28Z",
+        "ownerType": "User",
+        "description": "Minimalistic private note-taking app with focus on typography",
+        "license": null,
+        "forks": 2,
+        "list": [
+          {
+            "number": 68,
+            "title": "Optimized Sorting to reduce startup",
+            "url": "https://github.com/johnSamilin/solo/pull/68",
+            "mergedAt": "2026-09-26T10:45:28Z",
+            "mergedBy": "johnSamilin",
+            "lines": 66
+          }
+        ]
+      },
+      {
+        "repo": "seleniumboot/selenium-boot",
+        "stars": 18,
+        "language": "Java",
+        "class": "external",
+        "prs": 16,
+        "lines": 6611,
+        "first": "2026-10-10T17:37:25Z",
+        "last": "2026-11-22T10:24:47Z",
+        "ownerType": "Organization",
+        "description": "The Spring Boot of Selenium — conventions and sensible defaults for Java test automation, without hiding WebDriver.",
+        "license": "Apache-2.0",
+        "forks": 24,
+        "list": [
+          {
+            "number": 273,
+            "title": "Chore: cleanup",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/273",
+            "mergedAt": "2026-11-22T10:24:47Z",
+            "mergedBy": "shossain786",
+            "lines": 148
+          },
+          {
+            "number": 261,
+            "title": "fix: Chars",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/261",
+            "mergedAt": "2026-11-17T01:21:51Z",
+            "mergedBy": "shossain786",
+            "lines": 313
+          },
+          {
+            "number": 248,
+            "title": "Feat/feature export html",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/248",
+            "mergedAt": "2026-11-11T02:30:26Z",
+            "mergedBy": "shossain786",
+            "lines": 441
+          },
+          {
+            "number": 242,
+            "title": "Feat/feature sortable columns",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/242",
+            "mergedAt": "2026-11-07T05:30:41Z",
+            "mergedBy": "shossain786",
+            "lines": 500
+          },
+          {
+            "number": 229,
+            "title": "Feat/215 persist report filters",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/229",
+            "mergedAt": "2026-11-01T09:55:12Z",
+            "mergedBy": "shossain786",
+            "lines": 195
+          },
+          {
+            "number": 222,
+            "title": "Docs/why accessibility and waitengine",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/222",
+            "mergedAt": "2026-10-30T01:35:34Z",
+            "mergedBy": "shossain786",
+            "lines": 295
+          },
+          {
+            "number": 199,
+            "title": "feat(network): support network mocking on Firefox via WebDriver BiDi …",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/199",
+            "mergedAt": "2026-10-25T01:25:10Z",
+            "mergedBy": "shossain786",
+            "lines": 871
+          },
+          {
+            "number": 189,
+            "title": "Feat/167 results by tag",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/189",
+            "mergedAt": "2026-10-22T01:25:47Z",
+            "mergedBy": "shossain786",
+            "lines": 628
+          },
+          {
+            "number": 177,
+            "title": "feat: feature added failure intelligence",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/177",
+            "mergedAt": "2026-10-21T03:12:13Z",
+            "mergedBy": "shossain786",
+            "lines": 611
+          },
+          {
+            "number": 169,
+            "title": "feat: add focused empty and regex assertions (#136)",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/169",
+            "mergedAt": "2026-10-19T01:18:45Z",
+            "mergedBy": "shossain786",
+            "lines": 223
+          },
+          {
+            "number": 158,
+            "title": "feat(cucumber): add JUnit Platform engine support and runner parity (…",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/158",
+            "mergedAt": "2026-10-18T01:47:28Z",
+            "mergedBy": "shossain786",
+            "lines": 381
+          },
+          {
+            "number": 157,
+            "title": "fix(chore): test-cleanup",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/157",
+            "mergedAt": "2026-10-17T01:26:17Z",
+            "mergedBy": "shossain786",
+            "lines": 195
+          },
+          {
+            "number": 154,
+            "title": "Feat/ci list failed tests",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/154",
+            "mergedAt": "2026-10-15T03:29:28Z",
+            "mergedBy": "shossain786",
+            "lines": 620
+          },
+          {
+            "number": 150,
+            "title": "feat(locator): waitFor, allTextContents, element screenshot (#135)",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/150",
+            "mergedAt": "2026-10-14T01:24:30Z",
+            "mergedBy": "shossain786",
+            "lines": 494
+          },
+          {
+            "number": 147,
+            "title": "feat(locator): form actions: clear, check, uncheck, isChecked, select…",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/147",
+            "mergedAt": "2026-10-12T01:28:00Z",
+            "mergedBy": "shossain786",
+            "lines": 425
+          },
+          {
+            "number": 143,
+            "title": "feat(locator): add first() and last() narrowing methods (#132)",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/143",
+            "mergedAt": "2026-10-10T17:37:25Z",
+            "mergedBy": "shossain786",
+            "lines": 271
+          }
+        ]
+      },
+      {
+        "repo": "alirux/tandem-transactional-outbox-kafka",
+        "stars": 16,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 74,
+        "first": "2026-09-25T19:47:36Z",
+        "last": "2026-09-25T19:47:36Z",
+        "ownerType": "User",
+        "description": "Transactional Outbox Pattern for Java: reliable, ordered event delivery from PostgreSQL to Kafka, with Spring Boot autoconfiguration. No CDC",
+        "license": "Apache-2.0",
+        "forks": 13,
+        "list": [
+          {
+            "number": 18,
+            "title": "feat: added ProblemTypePagesTest.java",
+            "url": "https://github.com/alirux/tandem-transactional-outbox-kafka/pull/18",
+            "mergedAt": "2026-09-25T19:47:36Z",
+            "mergedBy": "alirux",
+            "lines": 74
+          }
+        ]
+      },
+      {
+        "repo": "JackFurton/who-would-build-a-kernel-in-java",
+        "stars": 8,
+        "language": "Java",
+        "class": "team",
+        "prs": 6,
+        "lines": 576,
+        "first": "2026-11-11T02:07:41Z",
+        "last": "2026-11-24T22:55:17Z",
+        "ownerType": "User",
+        "description": "business casual",
+        "license": "GPL-2.0",
+        "forks": 22,
+        "list": [
+          {
+            "number": 317,
+            "title": "Feat: StringBuilder - insert and more",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/317",
+            "mergedAt": "2026-11-24T22:55:17Z",
+            "mergedBy": "JackFurton",
+            "lines": 103
+          },
+          {
+            "number": 291,
+            "title": "Feat/reagions command",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/291",
+            "mergedAt": "2026-11-15T14:45:01Z",
+            "mergedBy": "JackFurton",
+            "lines": 15
+          },
+          {
+            "number": 290,
+            "title": "feat: Object and Arrays helper methods",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/290",
+            "mergedAt": "2026-11-13T21:47:43Z",
+            "mergedBy": "JackFurton",
+            "lines": 125
+          },
+          {
+            "number": 280,
+            "title": "feat/Int-Long-Operations",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/280",
+            "mergedAt": "2026-11-12T22:38:17Z",
+            "mergedBy": "JackFurton",
+            "lines": 134
+          },
+          {
+            "number": 273,
+            "title": "String Operations 2",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/273",
+            "mergedAt": "2026-11-12T02:56:38Z",
+            "mergedBy": "JackFurton",
+            "lines": 112
+          },
+          {
+            "number": 271,
+            "title": "Feat/string operations",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/271",
+            "mergedAt": "2026-11-11T02:07:41Z",
+            "mergedBy": "JackFurton",
+            "lines": 87
+          }
+        ]
+      },
+      {
+        "repo": "Create-Python-App/cpa-templates",
+        "stars": 3,
+        "language": "Python",
+        "class": "external",
+        "prs": 5,
+        "lines": 1660,
+        "first": "2026-07-17T02:43:34Z",
+        "last": "2026-10-05T15:38:38Z",
+        "ownerType": "Organization",
+        "description": null,
+        "license": "MIT",
+        "forks": 7,
+        "list": [
+          {
+            "number": 244,
+            "title": "docs: refresh security maintenance guide (#228)",
+            "url": "https://github.com/Create-Python-App/cpa-templates/pull/244",
+            "mergedAt": "2026-10-05T15:38:38Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 15
+          },
+          {
+            "number": 241,
+            "title": "docs: refresh maintenance and template quality guides",
+            "url": "https://github.com/Create-Python-App/cpa-templates/pull/241",
+            "mergedAt": "2026-10-04T07:00:41Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 392
+          },
+          {
+            "number": 103,
+            "title": "docs: add maintenance guide links to README",
+            "url": "https://github.com/Create-Python-App/cpa-templates/pull/103",
+            "mergedAt": "2026-07-24T13:45:59Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 6
+          },
+          {
+            "number": 70,
+            "title": "Add `all-pre-commit` and `fastapi-opentelemetry` extensions to CPA templates",
+            "url": "https://github.com/Create-Python-App/cpa-templates/pull/70",
+            "mergedAt": "2026-07-18T20:38:31Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 281
+          },
+          {
+            "number": 45,
+            "title": "added fastapi typed version",
+            "url": "https://github.com/Create-Python-App/cpa-templates/pull/45",
+            "mergedAt": "2026-07-17T02:43:34Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 966
+          }
+        ]
+      },
+      {
+        "repo": "seleniumboot/selenium-boot-migrator",
+        "stars": 2,
+        "language": "Java",
+        "class": "external",
+        "prs": 8,
+        "lines": 2799,
+        "first": "2026-09-26T15:49:44Z",
+        "last": "2026-10-03T17:23:39Z",
+        "ownerType": "Organization",
+        "description": "Migrate existing Selenium projects to Selenium Boot — analyze, detect migration opportunities, and automate the transition.",
+        "license": "NOASSERTION",
+        "forks": 6,
+        "list": [
+          {
+            "number": 31,
+            "title": "feat: migrate supporting features",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/31",
+            "mergedAt": "2026-10-03T17:23:39Z",
+            "mergedBy": "shossain786",
+            "lines": 234
+          },
+          {
+            "number": 32,
+            "title": "Issue 7 migration report",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/32",
+            "mergedAt": "2026-10-02T07:32:48Z",
+            "mergedBy": "shossain786",
+            "lines": 291
+          },
+          {
+            "number": 29,
+            "title": "Feat: added CLI Friendly output format and json",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/29",
+            "mergedAt": "2026-10-01T01:23:51Z",
+            "mergedBy": "shossain786",
+            "lines": 948
+          },
+          {
+            "number": 17,
+            "title": "Matz2009 patch 8",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/17",
+            "mergedAt": "2026-09-28T02:50:57Z",
+            "mergedBy": "shossain786",
+            "lines": 220
+          },
+          {
+            "number": 16,
+            "title": "feat: migrate command",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/16",
+            "mergedAt": "2026-09-27T10:18:49Z",
+            "mergedBy": "shossain786",
+            "lines": 578
+          },
+          {
+            "number": 13,
+            "title": "Detect driver lifecycle setup and teardown methods",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/13",
+            "mergedAt": "2026-09-27T05:36:42Z",
+            "mergedBy": "shossain786",
+            "lines": 203
+          },
+          {
+            "number": 12,
+            "title": "feat: gradle-support",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/12",
+            "mergedAt": "2026-09-26T16:31:49Z",
+            "mergedBy": "shossain786",
+            "lines": 253
+          },
+          {
+            "number": 14,
+            "title": "Detect Page Objects, `@FindBy` and PageFactory",
+            "url": "https://github.com/seleniumboot/selenium-boot-migrator/pull/14",
+            "mergedAt": "2026-09-26T15:49:44Z",
+            "mergedBy": "shossain786",
+            "lines": 72
+          }
+        ]
+      },
+      {
+        "repo": "Create-Python-App/create-python-app",
+        "stars": 2,
+        "language": "Python",
+        "class": "external",
+        "prs": 2,
+        "lines": 165,
+        "first": "2026-07-17T02:43:38Z",
+        "last": "2026-07-24T13:57:12Z",
+        "ownerType": "Organization",
+        "description": "Composable scaffolding CLI for production-ready Python apps (uv workspaces monorepo). Parity with Create-Node-App.",
+        "license": "MIT",
+        "forks": 2,
+        "list": [
+          {
+            "number": 257,
+            "title": "Docs: add fixture-based offline testing guidance and expand Hacktoberfest onboarding",
+            "url": "https://github.com/Create-Python-App/create-python-app/pull/257",
+            "mergedAt": "2026-07-24T13:57:12Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 145
+          },
+          {
+            "number": 186,
+            "title": "added tests and fastapi typed version",
+            "url": "https://github.com/Create-Python-App/create-python-app/pull/186",
+            "mergedAt": "2026-07-17T02:43:38Z",
+            "mergedBy": "ulises-jeremias",
+            "lines": 20
+          }
+        ]
+      },
+      {
+        "repo": "enghitalo/vcsr",
+        "stars": 2,
+        "language": "V",
+        "class": "external",
+        "prs": 1,
+        "lines": 274,
+        "first": "2026-10-16T12:27:16Z",
+        "last": "2026-10-16T12:27:16Z",
+        "ownerType": "User",
+        "description": null,
+        "license": "MIT",
+        "forks": 1,
+        "list": [
+          {
+            "number": 53,
+            "title": "chore: reformat tracked files to match V v3 fmt style (cycle 1) (#50)",
+            "url": "https://github.com/enghitalo/vcsr/pull/53",
+            "mergedAt": "2026-10-16T12:27:16Z",
+            "mergedBy": "enghitalo",
+            "lines": 274
+          }
+        ]
+      },
+      {
+        "repo": "maize-genetics/tassel",
+        "stars": 2,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 44,
+        "first": "2026-10-22T17:03:40Z",
+        "last": "2026-10-22T17:03:40Z",
+        "ownerType": "Organization",
+        "description": "Trait Analysis by aSSociation, Evolution and Linkage",
+        "license": "Apache-2.0",
+        "forks": 3,
+        "list": [
+          {
+            "number": 47,
+            "title": "Statistics gate: re-enable 4 of the 8 skipped tests (#38)",
+            "url": "https://github.com/maize-genetics/tassel/pull/47",
+            "mergedAt": "2026-10-22T17:03:40Z",
+            "mergedBy": "btmonier",
+            "lines": 44
+          }
+        ]
+      },
+      {
+        "repo": "bundlab/finance-coach",
+        "stars": 1,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 418,
+        "first": "2026-10-14T19:35:18Z",
+        "last": "2026-10-14T19:35:18Z",
+        "ownerType": "User",
+        "description": "A lightweight terminal-base Java application that helps users manage personal finances using the 50/30/20 budgeting rule. Features transacti",
+        "license": "MIT",
+        "forks": 12,
+        "list": [
+          {
+            "number": 13,
+            "title": "Reports",
+            "url": "https://github.com/bundlab/finance-coach/pull/13",
+            "mergedAt": "2026-10-14T19:35:18Z",
+            "mergedBy": "bundlab",
+            "lines": 418
+          }
+        ]
+      },
+      {
+        "repo": "arkaslittlemind/ScholarLens",
+        "stars": 1,
+        "language": "TypeScript",
+        "class": "external",
+        "prs": 1,
+        "lines": 4,
+        "first": "2026-09-27T20:10:29Z",
+        "last": "2026-09-27T20:10:29Z",
+        "ownerType": "User",
+        "description": "A scholarship and grant eligibility checker that cites the exact program rule behind every answer.",
+        "license": null,
+        "forks": 0,
+        "list": [
+          {
+            "number": 28,
+            "title": "remove em dashes",
+            "url": "https://github.com/arkaslittlemind/ScholarLens/pull/28",
+            "mergedAt": "2026-09-27T20:10:29Z",
+            "mergedBy": "arkaslittlemind",
+            "lines": 4
+          }
+        ]
+      },
+      {
+        "repo": "Stock-Trading/data-loader-1",
+        "stars": 1,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 74,
+        "first": "2026-09-24T15:13:27Z",
+        "last": "2026-09-24T15:13:27Z",
+        "ownerType": "Organization",
+        "description": null,
+        "license": null,
+        "forks": 3,
+        "list": [
+          {
+            "number": 34,
+            "title": "chore: Rename Package to LowerCase",
+            "url": "https://github.com/Stock-Trading/data-loader-1/pull/34",
+            "mergedAt": "2026-09-24T15:13:27Z",
+            "mergedBy": "piotrgrochowiecki",
+            "lines": 74
+          }
+        ]
+      },
+      {
+        "repo": "alok26sinha/nl2sql-java",
+        "stars": 0,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 79,
+        "first": "2026-11-17T06:25:16Z",
+        "last": "2026-11-17T06:25:16Z",
+        "ownerType": "User",
+        "description": null,
+        "license": "Apache-2.0",
+        "forks": 3,
+        "list": [
+          {
+            "number": 12,
+            "title": "Add official GHCR Docker image",
+            "url": "https://github.com/alok26sinha/nl2sql-java/pull/12",
+            "mergedAt": "2026-11-17T06:25:16Z",
+            "mergedBy": "alok26sinha",
+            "lines": 79
+          }
+        ]
+      },
+      {
+        "repo": "seleniumboot/selenium-boot-starter",
+        "stars": 0,
+        "language": "Java",
+        "class": "external",
+        "prs": 1,
+        "lines": 497,
+        "first": "2026-10-21T03:35:29Z",
+        "last": "2026-10-21T03:35:29Z",
+        "ownerType": "Organization",
+        "description": "Ready-to-run Selenium Boot starter: Maven, TestNG, one config file, passing tests. Use this template.",
+        "license": "NOASSERTION",
+        "forks": 1,
+        "list": [
+          {
+            "number": 2,
+            "title": "feat/add-maven-wrapper",
+            "url": "https://github.com/seleniumboot/selenium-boot-starter/pull/2",
+            "mergedAt": "2026-10-21T03:35:29Z",
+            "mergedBy": "shossain786",
+            "lines": 497
+          }
+        ]
+      }
+    ],
+    "unchecked": [],
+    "restrictedOrgs": [],
+    "timeline": [
+      {
+        "month": "2025-01",
+        "prs": 0
+      },
+      {
+        "month": "2025-02",
+        "prs": 0
+      },
+      {
+        "month": "2025-03",
+        "prs": 0
+      },
+      {
+        "month": "2025-04",
+        "prs": 0
+      },
+      {
+        "month": "2025-05",
+        "prs": 0
+      },
+      {
+        "month": "2025-06",
+        "prs": 0
+      },
+      {
+        "month": "2025-07",
+        "prs": 0
+      },
+      {
+        "month": "2025-08",
+        "prs": 3
+      },
+      {
+        "month": "2025-09",
+        "prs": 1
+      },
+      {
+        "month": "2025-10",
+        "prs": 2
+      },
+      {
+        "month": "2025-11",
+        "prs": 0
+      },
+      {
+        "month": "2025-12",
+        "prs": 0
+      },
+      {
+        "month": "2026-01",
+        "prs": 0
+      },
+      {
+        "month": "2026-02",
+        "prs": 0
+      },
+      {
+        "month": "2026-03",
+        "prs": 0
+      },
+      {
+        "month": "2026-04",
+        "prs": 0
+      },
+      {
+        "month": "2026-05",
+        "prs": 0
+      },
+      {
+        "month": "2026-06",
+        "prs": 0
+      },
+      {
+        "month": "2026-07",
+        "prs": 5
+      },
+      {
+        "month": "2026-08",
+        "prs": 0
+      },
+      {
+        "month": "2026-09",
+        "prs": 11
+      },
+      {
+        "month": "2026-10",
+        "prs": 23
+      },
+      {
+        "month": "2026-11",
+        "prs": 15
+      },
+      {
+        "month": "2026-12",
+        "prs": 0
+      }
+    ],
+    "stats": {
+      "additions": 63890,
+      "deletions": 1981,
+      "filesChanged": 338,
+      "medianDaysToMerge": 0.7,
+      "maintainers": 19,
+      "orgProjects": 11,
+      "userProjects": 12,
+      "licenses": [
+        "GPL-2.0",
+        "Apache-2.0",
+        "MIT",
+        "NOASSERTION",
+        "AGPL-3.0"
+      ]
+    },
+    "evidence": [
+      {
+        "repo": "ckan/ckan",
+        "stars": 5172,
+        "language": "Python",
+        "class": "external",
+        "number": 9560,
+        "title": "chore: changed accepts from accpets",
+        "url": "https://github.com/ckan/ckan/pull/9560",
+        "mergedAt": "2026-09-29T13:07:54Z",
+        "mergedBy": "wardi",
+        "lines": 2
+      },
+      {
+        "repo": "lingdojo/kana-dojo",
+        "stars": 3960,
+        "language": "TypeScript",
+        "class": "external",
+        "number": 31004,
+        "title": "content: add new common mistake",
+        "url": "https://github.com/lingdojo/kana-dojo/pull/31004",
+        "mergedAt": "2026-09-26T05:43:34Z",
+        "mergedBy": "tentoumushii",
+        "lines": 29
+      },
+      {
+        "repo": "IBM/AssetOpsBench",
+        "stars": 2563,
+        "language": "Python",
+        "class": "external",
+        "number": 54,
+        "title": "Fixed Git pull and Git Clone issues for windows",
+        "url": "https://github.com/IBM/AssetOpsBench/pull/54",
+        "mergedAt": "2025-09-23T03:10:09Z",
+        "mergedBy": "DhavalRepo18",
+        "lines": 0
+      },
+      {
+        "repo": "IBM/AssetOpsBench",
+        "stars": 2563,
+        "language": "Python",
+        "class": "external",
+        "number": 26,
+        "title": "Added validation and general scenarios class using pydantic",
+        "url": "https://github.com/IBM/AssetOpsBench/pull/26",
+        "mergedAt": "2025-08-21T13:20:20Z",
+        "mergedBy": "DhavalRepo18",
+        "lines": 144
+      },
+      {
+        "repo": "IBM/AssetOpsBench",
+        "stars": 2563,
+        "language": "Python",
+        "class": "external",
+        "number": 24,
+        "title": "Added MetaData",
+        "url": "https://github.com/IBM/AssetOpsBench/pull/24",
+        "mergedAt": "2025-08-15T04:13:30Z",
+        "mergedBy": "DhavalRepo18",
+        "lines": 213
+      },
+      {
+        "repo": "jonathanwvd/awesome-industrial-datasets",
+        "stars": 655,
+        "language": null,
+        "class": "external",
+        "number": 5,
+        "title": "Added LLM Centric FailureSensorIQ dataset",
+        "url": "https://github.com/jonathanwvd/awesome-industrial-datasets/pull/5",
+        "mergedAt": "2025-08-12T10:18:19Z",
+        "mergedBy": "jonathanwvd",
+        "lines": 51480
+      },
+      {
+        "repo": "ghostmkg/dsa-code",
+        "stars": 340,
+        "language": "C++",
+        "class": "external",
+        "number": 500,
+        "title": "Create mergeSort1.java",
+        "url": "https://github.com/ghostmkg/dsa-code/pull/500",
+        "mergedAt": "2025-10-06T05:02:25Z",
+        "mergedBy": "ghostmkg",
+        "lines": 247
+      },
+      {
+        "repo": "ghostmkg/Learning-Stories-Repository",
+        "stars": 155,
+        "language": "Python",
+        "class": "external",
+        "number": 109,
+        "title": "Create PUSHPAK-JAISWAL.md",
+        "url": "https://github.com/ghostmkg/Learning-Stories-Repository/pull/109",
+        "mergedAt": "2025-10-05T15:55:22Z",
+        "mergedBy": "ghostmkg",
+        "lines": 15
+      },
+      {
+        "repo": "TanbirRamim/open-source-radar",
+        "stars": 68,
+        "language": "JavaScript",
+        "class": "external",
+        "number": 106,
+        "title": "json helper tests",
+        "url": "https://github.com/TanbirRamim/open-source-radar/pull/106",
+        "mergedAt": "2026-10-11T14:48:34Z",
+        "mergedBy": "TanbirRamim",
+        "lines": 54
+      },
+      {
+        "repo": "Tuntii/viltrum",
+        "stars": 54,
+        "language": "V",
+        "class": "external",
+        "number": 131,
+        "title": "feat: added examples/todo_api",
+        "url": "https://github.com/Tuntii/viltrum/pull/131",
+        "mergedAt": "2026-11-16T01:15:08Z",
+        "mergedBy": "Tuntii",
+        "lines": 219
+      },
+      {
+        "repo": "Tuntii/viltrum",
+        "stars": 54,
+        "language": "V",
+        "class": "external",
+        "number": 130,
+        "title": "chore/unit-test-http2",
+        "url": "https://github.com/Tuntii/viltrum/pull/130",
+        "mergedAt": "2026-11-12T23:14:11Z",
+        "mergedBy": "Tuntii",
+        "lines": 89
+      },
+      {
+        "repo": "Tuntii/viltrum",
+        "stars": 54,
+        "language": "V",
+        "class": "external",
+        "number": 66,
+        "title": "fix(test): fix parser fuzz double-eval crash and add non-Linux engine stubs (#64)",
+        "url": "https://github.com/Tuntii/viltrum/pull/66",
+        "mergedAt": "2026-10-17T18:11:15Z",
+        "mergedBy": "Tuntii",
+        "lines": 19
+      },
+      {
+        "repo": "Tuntii/viltrum",
+        "stars": 54,
+        "language": "V",
+        "class": "external",
+        "number": 62,
+        "title": "chore: format V sources and enforce formatting in CI",
+        "url": "https://github.com/Tuntii/viltrum/pull/62",
+        "mergedAt": "2026-10-16T14:15:24Z",
+        "mergedBy": "Tuntii",
+        "lines": 15
+      },
+      {
+        "repo": "intel/dokimi",
+        "stars": 44,
+        "language": "Python",
+        "class": "external",
+        "number": 693,
+        "title": "test(pid_state): poll describe until child execs before asserting cmd…",
+        "url": "https://github.com/intel/dokimi/pull/693",
+        "mergedAt": "2026-11-13T21:10:51Z",
+        "mergedBy": "napetrov",
+        "lines": 4
+      },
+      {
+        "repo": "johnSamilin/solo",
+        "stars": 22,
+        "language": "TypeScript",
+        "class": "external",
+        "number": 68,
+        "title": "Optimized Sorting to reduce startup",
+        "url": "https://github.com/johnSamilin/solo/pull/68",
+        "mergedAt": "2026-09-26T10:45:28Z",
+        "mergedBy": "johnSamilin",
+        "lines": 66
+      }
+    ],
+    "store": "profile"
+  },
+  "signature": "4282b43be52a20cb4fb63f78004b79113dfd52e346bb64fb727a4c8162d8ee1faa494399e814615c04b20cc34f50b004dbb6ec4ce497032c5e71b58329003c09"
+}
