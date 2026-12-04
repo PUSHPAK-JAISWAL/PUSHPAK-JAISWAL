@@ -1,4 +1,4 @@
-name: Update GitHub Profile Trophies Cache
+name: Update Profile Trophies and Snake
 
 on:
   schedule:
@@ -8,12 +8,18 @@ on:
     branches:
       - main
       - master
+    paths:
+      - '.github/workflows/trophies.yml'
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-assets
+  cancel-in-progress: true
+
 jobs:
-  update-trophies:
+  update:
     runs-on: ubuntu-latest
 
     steps:
@@ -25,22 +31,26 @@ jobs:
         with:
           deno-version: v2.x
 
-      - name: Generate Trophies via Local Runner Engine
+      # WHY ONLY SOME TROPHIES SHOWED UP BEFORE
+      # The built-in GITHUB_TOKEN is scoped to this one repository. It cannot read
+      # your organisations, private-contribution counts or full account data, so
+      # the engine scored those trophies as "unknown" and hid them.
+      # A personal access token fixes that: add it as the repository secret
+      # TROPHY_PAT (classic token, scopes: read:user, read:org, repo).
+      # Without the secret this job still runs, using GITHUB_TOKEN as before.
+      - name: Generate trophies with the trophy engine
         env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN1: ${{ secrets.TROPHY_PAT || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN2: ${{ secrets.GITHUB_TOKEN }}
           PORT: 8080
         run: |
           git clone --depth=1 https://github.com/ryo-ma/github-profile-trophy.git /tmp/trophy-engine
           cd /tmp/trophy-engine
-
           deno cache main.ts
 
-          # Start server locally inside the runner
           deno run -A main.ts &
           SERVER_PID=$!
 
-          # Wait for runner's local port to open
           for i in {1..30}; do
             if curl -s "http://localhost:8080/" >/dev/null 2>&1; then
               break
@@ -48,28 +58,41 @@ jobs:
             sleep 1
           done
 
-          # Fetch the generated SVG from localhost
-          curl -fsSL "http://localhost:8080/?username=${{ github.repository_owner }}&theme=flat" \
+          # 8 columns x 2 rows fits all 15 trophies the engine has (7 normal + 8 secret).
+          # Secret trophies only appear once you have earned them, so the exact count varies.
+          curl -fsSL "http://localhost:8080/?username=${{ github.repository_owner }}&theme=tokyonight&column=8&row=2&margin-w=8&margin-h=8" \
             -o "${GITHUB_WORKSPACE}/profile-trophies.svg"
 
           kill $SERVER_PID 2>/dev/null || true
 
           cd "${GITHUB_WORKSPACE}"
-          if [ -f "profile-trophies.svg" ] && grep -q "<svg" profile-trophies.svg; then
-            echo "Success! Profile trophies generated locally on runner."
-          else
-            echo "Failed to produce SVG output."
+          COUNT=$(grep -o 'font-size="13"' profile-trophies.svg | wc -l)
+          echo "Trophies rendered: ${COUNT}"
+          grep -o 'font-size="13" fill="[^"]*">[A-Za-z0-9]*' profile-trophies.svg | sed 's/.*>//' | tr '\n' ' '
+          echo
+          # The engine always draws the 7 base trophies, fewer means the API call failed.
+          if [ "${COUNT}" -lt 7 ]; then
+            echo "Trophy generation looks incomplete (${COUNT} found)."
             exit 1
           fi
 
-      - name: Commit and Push Cached Trophies
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Commit and push generated assets
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add profile-trophies.svg
+          git add profile-trophies.svg dist/*.svg
           if git diff --staged --quiet; then
-            echo "No changes in trophy stats today."
+            echo "Nothing changed today."
           else
-            git commit -m "Auto-update profile trophies daily cache [skip ci]"
+            git commit -m "Auto-update profile trophies and snake [skip ci]"
+            git pull --rebase
             git push
           fi
