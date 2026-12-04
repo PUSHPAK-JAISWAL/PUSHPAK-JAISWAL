@@ -1,4 +1,4 @@
-name: Update Profile Trophies and Snake
+name: Update Profile (README, stats, trophies, snake)
 
 on:
   schedule:
@@ -10,6 +10,8 @@ on:
       - master
     paths:
       - '.github/workflows/trophies.yml'
+      - 'scripts/build.mjs'
+      - 'README.template.md'
 
 permissions:
   contents: write
@@ -31,14 +33,16 @@ jobs:
         with:
           deno-version: v2.x
 
-      # WHY ONLY SOME TROPHIES SHOWED UP BEFORE
-      # The built-in GITHUB_TOKEN is scoped to this one repository. It cannot read
-      # your organisations, private-contribution counts or full account data, so
-      # the engine scored those trophies as "unknown" and hid them.
-      # A personal access token fixes that: add it as the repository secret
-      # TROPHY_PAT (classic token, scopes: read:user, read:org, repo).
-      # Without the secret this job still runs, using GITHUB_TOKEN as before.
-      - name: Generate trophies with the trophy engine
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Optional but recommended: add a repository secret TROPHY_PAT (classic token,
+      # scopes: read:user, read:org, repo). The built-in GITHUB_TOKEN only sees this one
+      # repository, so organisation membership and private-contribution counts are missing
+      # and some trophies / stats come out lower. Without the secret everything still runs.
+      - name: Generate trophies (all of them)
         env:
           GITHUB_TOKEN1: ${{ secrets.TROPHY_PAT || secrets.GITHUB_TOKEN }}
           GITHUB_TOKEN2: ${{ secrets.GITHUB_TOKEN }}
@@ -46,8 +50,13 @@ jobs:
         run: |
           git clone --depth=1 https://github.com/ryo-ma/github-profile-trophy.git /tmp/trophy-engine
           cd /tmp/trophy-engine
-          deno cache main.ts
 
+          # By default the engine hides secret trophies you have not earned yet.
+          # Dropping this one filter makes every trophy the engine has visible.
+          # Delete this line if you prefer to show earned trophies only.
+          sed -i '/trophyList.filterByHidden();/d' src/card.ts
+
+          deno cache main.ts
           deno run -A main.ts &
           SERVER_PID=$!
 
@@ -58,8 +67,7 @@ jobs:
             sleep 1
           done
 
-          # 8 columns x 2 rows fits all 15 trophies the engine has (7 normal + 8 secret).
-          # Secret trophies only appear once you have earned them, so the exact count varies.
+          # 8 columns x 2 rows holds all 15 trophies the engine has (7 normal + 8 secret).
           curl -fsSL "http://localhost:8080/?username=${{ github.repository_owner }}&theme=tokyonight&column=8&row=2&margin-w=8&margin-h=8" \
             -o "${GITHUB_WORKSPACE}/profile-trophies.svg"
 
@@ -68,9 +76,6 @@ jobs:
           cd "${GITHUB_WORKSPACE}"
           COUNT=$(grep -o 'font-size="13"' profile-trophies.svg | wc -l)
           echo "Trophies rendered: ${COUNT}"
-          grep -o 'font-size="13" fill="[^"]*">[A-Za-z0-9]*' profile-trophies.svg | sed 's/.*>//' | tr '\n' ' '
-          echo
-          # The engine always draws the 7 base trophies, fewer means the API call failed.
           if [ "${COUNT}" -lt 7 ]; then
             echo "Trophy generation looks incomplete (${COUNT} found)."
             exit 1
@@ -84,15 +89,24 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Commit and push generated assets
+      # Builds assets/stats.svg, assets/languages.svg, assets/streak.svg and README.md
+      # from the GitHub API, .oss-proof/certificate.json and README.template.md.
+      - name: Build README and stat cards
+        env:
+          GH_TOKEN: ${{ secrets.TROPHY_PAT || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: node scripts/build.mjs
+
+      - name: Commit and push generated files
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add profile-trophies.svg dist/*.svg
+          git add README.md profile-trophies.svg assets/*.svg dist/*.svg
           if git diff --staged --quiet; then
-            echo "Nothing changed today."
+            echo "Nothing changed."
           else
-            git commit -m "Auto-update profile trophies and snake [skip ci]"
+            git commit -m "Auto-update profile README, stats, trophies and snake [skip ci]"
             git pull --rebase
             git push
           fi
+
