@@ -117,36 +117,36 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/pushcode-v2">🔭 pushcode-v2</a></b><br>
- A modern cloud-based development platform powered by AI and secure containerized execution.<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/pushcode-v2?style=flat-square&logo=github" alt="stars"/>
-</td>
-<td width="50%" valign="top">
 <b><a href="https://github.com/PUSHPAK-JAISWAL/ML_LAB">🧪 ML_LAB</a></b><br>
 ML Lab is a comprehensive learning repository containing practical machine learning implementations, algorithm tutori...<br>
 <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/ML_LAB?style=flat-square&logo=github" alt="stars"/>
 </td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/OSS-Proof">🌱 OSS-Proof</a></b><br>
+Verifiable open source contribution grades for developers. Badge and certificate for your GitHub profile, no database...<br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/OSS-Proof?style=flat-square&logo=github" alt="stars"/>
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/CyberMaze-3D">🛠️ CyberMaze-3D</a></b><br>
+<b><a href="https://github.com/PUSHPAK-JAISWAL/DBATU-CP">🚀 DBATU-CP</a></b><br>
+This repository consists of Archive of DBATU COMPETITIVE PROGRAMMING LAB solution in multiple languages making with C...<br>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/DBATU-CP?style=flat-square&logo=github" alt="stars"/>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/neetcode-gpt">🎯 neetcode-gpt</a></b><br>
+GPT built from scratch — assembled from my NeetCode ML course submissions<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/neetcode-gpt?style=flat-square&logo=github" alt="stars"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/CyberMaze-3D">🎮 CyberMaze-3D</a></b><br>
 This is the GAME to make people go out of there houses and Touch some grass <br>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/CyberMaze-3D?style=flat-square&logo=github" alt="stars"/>
 </td>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/GATE-PAPERS">📦 GATE-PAPERS</a></b><br>
-THIS IS A EASIER WAY TO ALWAYS HAVE ACCESS TO GATE PAPERS<br>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/GATE-PAPERS?style=flat-square&logo=github" alt="stars"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/Scout">🧩 Scout</a></b><br>
-Single-file desktop app for finding GitHub issues you can actually do. Written in V.<br>
-<img src="https://img.shields.io/badge/V-5D87BF?style=flat-square&logo=v&logoColor=white" alt="V"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/Scout?style=flat-square&logo=github" alt="stars"/>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/AgroML-Hub">🌱 AgroML-Hub</a></b><br>
+<b><a href="https://github.com/PUSHPAK-JAISWAL/AgroML-Hub">🎮 AgroML-Hub</a></b><br>
 AgroML-Hub is a comparative machine learning platform for agricultural datasets (mushroom, forest, and seeds) featuri...<br>
 <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/AgroML-Hub?style=flat-square&logo=github" alt="stars"/>
 </td>
@@ -184,7 +184,7 @@ AgroML-Hub is a comparative machine learning platform for agricultural datasets 
 
 <div align="center">
 
-<sub>Thanks for stopping by. Let's learn, build and grow together. 🚀 &nbsp;·&nbsp; auto-updated 2026-12-07</sub>
+<sub>Thanks for stopping by. Let's learn, build and grow together. 🚀 &nbsp;·&nbsp; auto-updated 2026-12-08</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="" width="100%"/>
 
