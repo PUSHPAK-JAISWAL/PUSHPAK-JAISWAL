@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="120" viewBox="0 0 380 120" role="img" aria-label="OSS Proof grade B, score 65.1 out of 100 for PUSHPAK-JAISWAL">
-<title>OSS Proof grade B, score 65.1 out of 100 for PUSHPAK-JAISWAL</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="120" viewBox="0 0 380 120" role="img" aria-label="OSS Proof grade B, score 66.6 out of 100 for PUSHPAK-JAISWAL">
+<title>OSS Proof grade B, score 66.6 out of 100 for PUSHPAK-JAISWAL</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".6" stop-color="#1b1442"/><stop offset="1" stop-color="#0b2a33"/></linearGradient>
 <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7df9e0"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff7ac8"/></linearGradient>
@@ -26,8 +26,8 @@
 <text x="124" y="56" font-family="Verdana,'DejaVu Sans',sans-serif" font-size="17" font-weight="700" fill="#ffffff">@PUSHPAK-JAISWAL</text>
 <text x="124" y="74" font-family="Verdana,'DejaVu Sans',sans-serif" font-size="10" fill="#b8c4ee">23 open source projects</text>
 <rect x="124" y="88" width="130" height="7" rx="3.5" fill="#fff" opacity=".1"/>
-<rect x="124" y="88" width="0" height="7" rx="3.5" fill="url(#ac)"><animate attributeName="width" from="0" to="84.6" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>
-<text x="346" y="82" text-anchor="end" font-family="Verdana,'DejaVu Sans',sans-serif" font-size="26" font-weight="700" fill="#ffffff">65.1</text>
+<rect x="124" y="88" width="0" height="7" rx="3.5" fill="url(#ac)"><animate attributeName="width" from="0" to="86.6" dur="1.4s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>
+<text x="346" y="82" text-anchor="end" font-family="Verdana,'DejaVu Sans',sans-serif" font-size="26" font-weight="700" fill="#ffffff">66.6</text>
 <text x="346" y="98" text-anchor="end" font-family="Verdana,'DejaVu Sans',sans-serif" font-size="10" fill="#b8c4ee">out of 100</text>
 <circle cx="354" cy="22" r="8" fill="url(#ac)"/><path d="M350.2 22.2l2.7 2.7 4.9-5.3" fill="none" stroke="#0b1419" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

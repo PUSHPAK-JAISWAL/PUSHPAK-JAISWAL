@@ -59,36 +59,36 @@
       ]
     },
     "activity": {
-      "commitsLastYear": 1516,
-      "prsLastYear": 224,
-      "reviewsLastYear": 225,
-      "issuesLastYear": 188,
-      "privateLastYear": 6124,
-      "reviewsGiven": 166,
+      "commitsLastYear": 1543,
+      "prsLastYear": 229,
+      "reviewsLastYear": 236,
+      "issuesLastYear": 189,
+      "privateLastYear": 6069,
+      "reviewsGiven": 177,
       "issuesOpened": 52
     },
     "country": "India",
     "countryCode": "IN",
     "accountCreatedAt": "2023-10-29T15:14:59Z",
-    "issuedAt": "2026-12-04T06:15:36.664Z",
-    "score": 65.1,
+    "issuedAt": "2026-12-09T06:42:30.811Z",
+    "score": 66.6,
     "grade": "B",
     "gradeLabel": "Solid",
     "breakdown": {
-      "impact": 32.7,
+      "impact": 33,
       "breadth": 18.9,
-      "consistency": 7.8,
-      "trust": 5.7
+      "consistency": 8.9,
+      "trust": 5.8
     },
     "counts": {
-      "mergedFound": 79,
-      "outsideOwnRepos": 79,
-      "sampled": 79,
-      "counted": 60,
+      "mergedFound": 84,
+      "outsideOwnRepos": 84,
+      "sampled": 84,
+      "counted": 65,
       "selfMerged": 19,
       "unverifiable": 0,
       "repos": 23,
-      "activeMonths24": 7,
+      "activeMonths24": 8,
       "orgs": 0,
       "truncated": false,
       "foundProjects": 23,
@@ -97,17 +97,17 @@
     "languages": [
       {
         "name": "Java",
-        "weight": 47.1,
-        "share": 44.1,
-        "prs": 38,
+        "weight": 53.7,
+        "share": 46.8,
+        "prs": 43,
         "repos": 11,
         "own": 4,
         "color": "#b07219"
       },
       {
         "name": "Python",
-        "weight": 22.5,
-        "share": 21.1,
+        "weight": 22.6,
+        "share": 19.7,
         "prs": 16,
         "repos": 9,
         "own": 2,
@@ -116,7 +116,7 @@
       {
         "name": "TypeScript",
         "weight": 8.6,
-        "share": 8,
+        "share": 7.5,
         "prs": 3,
         "repos": 3,
         "own": 9,
@@ -124,8 +124,8 @@
       },
       {
         "name": "V",
-        "weight": 7.3,
-        "share": 6.9,
+        "weight": 7.5,
+        "share": 6.5,
         "prs": 5,
         "repos": 2,
         "own": 2,
@@ -134,7 +134,7 @@
       {
         "name": "Jupyter Notebook",
         "weight": 5.2,
-        "share": 4.8,
+        "share": 4.5,
         "prs": 3,
         "repos": 1,
         "own": 2,
@@ -142,8 +142,8 @@
       },
       {
         "name": "HTML",
-        "weight": 4.6,
-        "share": 4.3,
+        "weight": 4.5,
+        "share": 4,
         "prs": 0,
         "repos": 0,
         "own": 10,
@@ -151,16 +151,16 @@
       },
       {
         "name": "JavaScript",
-        "weight": 3.6,
-        "share": 3.3,
+        "weight": 4.4,
+        "share": 3.8,
         "prs": 1,
         "repos": 1,
-        "own": 3,
+        "own": 4,
         "color": "#f1e05a"
       },
       {
         "name": "CSS",
-        "weight": 1.8,
+        "weight": 1.9,
         "share": 1.7,
         "prs": 0,
         "repos": 0,
@@ -169,8 +169,8 @@
       },
       {
         "name": "C++",
-        "weight": 1.5,
-        "share": 1.5,
+        "weight": 1.6,
+        "share": 1.4,
         "prs": 1,
         "repos": 1,
         "own": 1,
@@ -179,7 +179,7 @@
       {
         "name": "C",
         "weight": 1.2,
-        "share": 1.2,
+        "share": 1.1,
         "prs": 0,
         "repos": 0,
         "own": 1,
@@ -188,7 +188,7 @@
       {
         "name": "Kotlin",
         "weight": 1,
-        "share": 1,
+        "share": 0.9,
         "prs": 0,
         "repos": 0,
         "own": 2,
@@ -240,11 +240,11 @@
         "color": "#b2b7f8"
       }
     ],
-    "lastMergedAt": "2026-11-24T22:55:17Z",
+    "lastMergedAt": "2026-12-08T15:36:08Z",
     "repos": [
       {
         "repo": "ckan/ckan",
-        "stars": 5172,
+        "stars": 5174,
         "language": "Python",
         "class": "external",
         "prs": 1,
@@ -254,7 +254,7 @@
         "ownerType": "Organization",
         "description": "CKAN is an open-source DMS (data management system) for powering data hubs and data portals. CKAN makes it easy to publish, share and use da",
         "license": "NOASSERTION",
-        "forks": 2126,
+        "forks": 2127,
         "list": [
           {
             "number": 9560,
@@ -268,7 +268,7 @@
       },
       {
         "repo": "lingdojo/kana-dojo",
-        "stars": 3960,
+        "stars": 3982,
         "language": "TypeScript",
         "class": "external",
         "prs": 1,
@@ -278,7 +278,7 @@
         "ownerType": "Organization",
         "description": "Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginn",
         "license": "AGPL-3.0",
-        "forks": 4068,
+        "forks": 4105,
         "list": [
           {
             "number": 31004,
@@ -292,7 +292,7 @@
       },
       {
         "repo": "IBM/AssetOpsBench",
-        "stars": 2563,
+        "stars": 2578,
         "language": "Python",
         "class": "external",
         "prs": 3,
@@ -302,7 +302,7 @@
         "ownerType": "Organization",
         "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for In",
         "license": "Apache-2.0",
-        "forks": 381,
+        "forks": 386,
         "list": [
           {
             "number": 54,
@@ -332,7 +332,7 @@
       },
       {
         "repo": "jonathanwvd/awesome-industrial-datasets",
-        "stars": 655,
+        "stars": 657,
         "language": null,
         "class": "external",
         "prs": 1,
@@ -356,7 +356,7 @@
       },
       {
         "repo": "ghostmkg/dsa-code",
-        "stars": 340,
+        "stars": 341,
         "language": "C++",
         "class": "external",
         "prs": 1,
@@ -404,7 +404,7 @@
       },
       {
         "repo": "TanbirRamim/open-source-radar",
-        "stars": 68,
+        "stars": 73,
         "language": "JavaScript",
         "class": "external",
         "prs": 1,
@@ -414,7 +414,7 @@
         "ownerType": "User",
         "description": "Good first issues you can start today: unclaimed beginner issues from active open source projects, by language and topic, refreshed every 12",
         "license": "MIT",
-        "forks": 145,
+        "forks": 154,
         "list": [
           {
             "number": 106,
@@ -428,7 +428,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 54,
+        "stars": 58,
         "language": "V",
         "class": "external",
         "prs": 4,
@@ -438,7 +438,7 @@
         "ownerType": "User",
         "description": "A web framework for V that owns the wire: its own HTTP/1.1, HTTP/2, WebSocket and TLS 1.3 engine, one epoll worker per CPU, no allocation pe",
         "license": "MIT",
-        "forks": 4,
+        "forks": 5,
         "list": [
           {
             "number": 131,
@@ -476,7 +476,7 @@
       },
       {
         "repo": "intel/dokimi",
-        "stars": 44,
+        "stars": 50,
         "language": "Python",
         "class": "external",
         "prs": 1,
@@ -486,7 +486,7 @@
         "ownerType": "Organization",
         "description": "Dokimi (Greek δοκιμή, \"test, proof\") measures whether a skill, MCP doc source, agent profile or repository guidance actually helps a coding ",
         "license": "Apache-2.0",
-        "forks": 13,
+        "forks": 15,
         "list": [
           {
             "number": 693,
@@ -500,7 +500,7 @@
       },
       {
         "repo": "johnSamilin/solo",
-        "stars": 22,
+        "stars": 23,
         "language": "TypeScript",
         "class": "external",
         "prs": 1,
@@ -524,18 +524,34 @@
       },
       {
         "repo": "seleniumboot/selenium-boot",
-        "stars": 18,
+        "stars": 19,
         "language": "Java",
         "class": "external",
-        "prs": 16,
-        "lines": 6611,
+        "prs": 18,
+        "lines": 7466,
         "first": "2026-10-10T17:37:25Z",
-        "last": "2026-11-22T10:24:47Z",
+        "last": "2026-12-08T15:36:08Z",
         "ownerType": "Organization",
         "description": "The Spring Boot of Selenium — conventions and sensible defaults for Java test automation, without hiding WebDriver.",
         "license": "Apache-2.0",
-        "forks": 24,
+        "forks": 26,
         "list": [
+          {
+            "number": 306,
+            "title": "refactor(reporting): extract TimelineSectionBuilder and ReportHistory…",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/306",
+            "mergedAt": "2026-12-08T15:36:08Z",
+            "mergedBy": "shossain786",
+            "lines": 672
+          },
+          {
+            "number": 305,
+            "title": "refactor(reporting): extract ReportHtmlSupport from HtmlReportGenerator",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/305",
+            "mergedAt": "2026-12-06T13:02:30Z",
+            "mergedBy": "shossain786",
+            "lines": 183
+          },
           {
             "number": 273,
             "title": "Chore: cleanup",
@@ -678,7 +694,7 @@
         "ownerType": "User",
         "description": "Transactional Outbox Pattern for Java: reliable, ordered event delivery from PostgreSQL to Kafka, with Spring Boot autoconfiguration. No CDC",
         "license": "Apache-2.0",
-        "forks": 13,
+        "forks": 14,
         "list": [
           {
             "number": 18,
@@ -695,15 +711,39 @@
         "stars": 8,
         "language": "Java",
         "class": "team",
-        "prs": 6,
-        "lines": 576,
+        "prs": 9,
+        "lines": 1014,
         "first": "2026-11-11T02:07:41Z",
-        "last": "2026-11-24T22:55:17Z",
+        "last": "2026-12-08T03:04:28Z",
         "ownerType": "User",
         "description": "business casual",
         "license": "GPL-2.0",
         "forks": 22,
         "list": [
+          {
+            "number": 349,
+            "title": "feat-date-cmos",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/349",
+            "mergedAt": "2026-12-08T03:04:28Z",
+            "mergedBy": "JackFurton",
+            "lines": 188
+          },
+          {
+            "number": 346,
+            "title": "Add PS/2 shell command history",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/346",
+            "mergedAt": "2026-12-05T18:54:46Z",
+            "mergedBy": "JackFurton",
+            "lines": 137
+          },
+          {
+            "number": 344,
+            "title": "FrameBuffer Console: Tab stops",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/344",
+            "mergedAt": "2026-12-05T00:52:15Z",
+            "mergedBy": "JackFurton",
+            "lines": 113
+          },
           {
             "number": 317,
             "title": "Feat: StringBuilder - insert and more",
@@ -1188,13 +1228,13 @@
       },
       {
         "month": "2026-12",
-        "prs": 0
+        "prs": 5
       }
     ],
     "stats": {
-      "additions": 63890,
-      "deletions": 1981,
-      "filesChanged": 338,
+      "additions": 64755,
+      "deletions": 2409,
+      "filesChanged": 359,
       "medianDaysToMerge": 0.7,
       "maintainers": 19,
       "orgProjects": 11,
@@ -1210,7 +1250,7 @@
     "evidence": [
       {
         "repo": "ckan/ckan",
-        "stars": 5172,
+        "stars": 5174,
         "language": "Python",
         "class": "external",
         "number": 9560,
@@ -1222,7 +1262,7 @@
       },
       {
         "repo": "lingdojo/kana-dojo",
-        "stars": 3960,
+        "stars": 3982,
         "language": "TypeScript",
         "class": "external",
         "number": 31004,
@@ -1234,7 +1274,7 @@
       },
       {
         "repo": "IBM/AssetOpsBench",
-        "stars": 2563,
+        "stars": 2578,
         "language": "Python",
         "class": "external",
         "number": 54,
@@ -1246,7 +1286,7 @@
       },
       {
         "repo": "IBM/AssetOpsBench",
-        "stars": 2563,
+        "stars": 2578,
         "language": "Python",
         "class": "external",
         "number": 26,
@@ -1258,7 +1298,7 @@
       },
       {
         "repo": "IBM/AssetOpsBench",
-        "stars": 2563,
+        "stars": 2578,
         "language": "Python",
         "class": "external",
         "number": 24,
@@ -1270,7 +1310,7 @@
       },
       {
         "repo": "jonathanwvd/awesome-industrial-datasets",
-        "stars": 655,
+        "stars": 657,
         "language": null,
         "class": "external",
         "number": 5,
@@ -1282,7 +1322,7 @@
       },
       {
         "repo": "ghostmkg/dsa-code",
-        "stars": 340,
+        "stars": 341,
         "language": "C++",
         "class": "external",
         "number": 500,
@@ -1306,7 +1346,7 @@
       },
       {
         "repo": "TanbirRamim/open-source-radar",
-        "stars": 68,
+        "stars": 73,
         "language": "JavaScript",
         "class": "external",
         "number": 106,
@@ -1318,7 +1358,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 54,
+        "stars": 58,
         "language": "V",
         "class": "external",
         "number": 131,
@@ -1330,7 +1370,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 54,
+        "stars": 58,
         "language": "V",
         "class": "external",
         "number": 130,
@@ -1342,7 +1382,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 54,
+        "stars": 58,
         "language": "V",
         "class": "external",
         "number": 66,
@@ -1354,7 +1394,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 54,
+        "stars": 58,
         "language": "V",
         "class": "external",
         "number": 62,
@@ -1366,7 +1406,7 @@
       },
       {
         "repo": "intel/dokimi",
-        "stars": 44,
+        "stars": 50,
         "language": "Python",
         "class": "external",
         "number": 693,
@@ -1378,7 +1418,7 @@
       },
       {
         "repo": "johnSamilin/solo",
-        "stars": 22,
+        "stars": 23,
         "language": "TypeScript",
         "class": "external",
         "number": 68,
@@ -1391,5 +1431,5 @@
     ],
     "store": "profile"
   },
-  "signature": "4282b43be52a20cb4fb63f78004b79113dfd52e346bb64fb727a4c8162d8ee1faa494399e814615c04b20cc34f50b004dbb6ec4ce497032c5e71b58329003c09"
+  "signature": "7f1fd379e862f1b5b6da10674513d284068b5808ecf0e249ca178b17067cb9b42cfbd721946a5129ed05226f9d3b508279cc01fba1047a3b03bdc9f27679e70f"
 }
