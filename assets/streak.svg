@@ -19,6 +19,6 @@
 <rect x=".5" y=".5" width="659" height="135" rx="10" fill="url(#bg)" stroke="#2f3350"/>
 <text x="22" y="32" class="t">Contribution Streak</text>
 <line x1="220" y1="56" x2="220" y2="116" stroke="#2f3350"/><line x1="440" y1="56" x2="440" y2="116" stroke="#2f3350"/><g class="fade" style="animation-delay:0ms"><text x="110" y="84" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#70a5fd">8.3k</text><text x="110" y="110" text-anchor="middle" class="l">Contributions, past year</text></g>
-<g class="fade" style="animation-delay:150ms"><text x="330" y="84" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#ff9e64">367</text><text x="330" y="110" text-anchor="middle" class="l">Current streak (days)</text></g>
-<g class="fade" style="animation-delay:300ms"><text x="550" y="84" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#bf91f3">367</text><text x="550" y="110" text-anchor="middle" class="l">Longest streak (days)</text></g>
+<g class="fade" style="animation-delay:150ms"><text x="330" y="84" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#ff9e64">368</text><text x="330" y="110" text-anchor="middle" class="l">Current streak (days)</text></g>
+<g class="fade" style="animation-delay:300ms"><text x="550" y="84" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#bf91f3">368</text><text x="550" y="110" text-anchor="middle" class="l">Longest streak (days)</text></g>
 </svg>

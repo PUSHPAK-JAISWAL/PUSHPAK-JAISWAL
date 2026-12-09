@@ -6,11 +6,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Pushpak%20Jaiswal&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20AI%2FML%20%C2%B7%20Open%20Source&descAlignY=60&descSize=20&animation=fadeIn" alt="Pushpak Jaiswal banner" width="100%"/>
 
-<a href="https://github.com/PUSHPAK-JAISWAL"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&height=40&lines=Student%20%7C%20Aspiring%20Full-Stack%20%26%20AI%2FML%20Developer;79%20merged%20open-source%20PRs%20across%2023%20projects%20%F0%9F%9A%80;Jupyter%20Notebook%20%E2%80%A2%20TypeScript%20%E2%80%A2%20C%20%E2%80%A2%20JavaScript;Spring%20Boot%20%E2%80%A2%20FastAPI%20%E2%80%A2%20React%20%E2%80%A2%20Selenium" alt="Typing intro"/></a>
+<a href="https://github.com/PUSHPAK-JAISWAL"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=720&height=40&lines=Student%20%7C%20Aspiring%20Full-Stack%20%26%20AI%2FML%20Developer;84%20merged%20open-source%20PRs%20across%2023%20projects%20%F0%9F%9A%80;Jupyter%20Notebook%20%E2%80%A2%20TypeScript%20%E2%80%A2%20C%20%E2%80%A2%20JavaScript;Spring%20Boot%20%E2%80%A2%20FastAPI%20%E2%80%A2%20React%20%E2%80%A2%20Selenium" alt="Typing intro"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=PUSHPAK-JAISWAL&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/PUSHPAK-JAISWAL?label=Followers&style=flat-square&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/badge/OSS%20Proof-Grade%20B%20%C2%B7%2065.1-8a5bff?style=flat-square" alt="OSS Proof grade"/>
+<img src="https://img.shields.io/badge/OSS%20Proof-Grade%20B%20%C2%B7%2066.6-8a5bff?style=flat-square" alt="OSS Proof grade"/>
 <a href="https://pushpak-jaiswal.github.io/portfolio-website/"><img src="https://img.shields.io/badge/Portfolio-visit-00e5ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://pushpak-jaiswal.github.io/OSS-Proof/#/verify/PUSHPAK-JAISWAL"><img src="https://img.shields.io/badge/Verify-my%20OSS%20work-ff4df0?style=flat-square" alt="Verify OSS work"/></a>
 
@@ -25,8 +25,8 @@
 
 ### 👋 Hi, I'm Pushpak
 🎓 **Student** building toward **Full-Stack** and **AI/ML** engineering, from India 🇮🇳<br>
-🔭 Lately I'm merging into [who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java), [selenium-boot](https://github.com/seleniumboot/selenium-boot) and [nl2sql-java](https://github.com/alok26sinha/nl2sql-java)<br>
-🌱 I learn by contributing: **79 merged PRs** into **23 projects**, busiest in [selenium-boot](https://github.com/seleniumboot/selenium-boot) (16 merged PRs)<br>
+🔭 Lately I'm merging into [selenium-boot](https://github.com/seleniumboot/selenium-boot), [who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) and [nl2sql-java](https://github.com/alok26sinha/nl2sql-java)<br>
+🌱 I learn by contributing: **84 merged PRs** into **23 projects**, busiest in [selenium-boot](https://github.com/seleniumboot/selenium-boot) (18 merged PRs)<br>
 ⚡ Ask me about Java, Spring Boot, Python, React, test automation or comparing ML models
 
 </td>
@@ -89,11 +89,11 @@
 ### 🌍 Open Source, Verified
 <a href="https://pushpak-jaiswal.github.io/OSS-Proof/#/verify/PUSHPAK-JAISWAL"><img src="https://raw.githubusercontent.com/PUSHPAK-JAISWAL/PUSHPAK-JAISWAL/HEAD/.oss-proof/badge.neon.svg" alt="OSS Proof badge" width="100%"/></a>
 
-<img src="https://img.shields.io/badge/Merged%20PRs-79-2ea44f?style=flat-square" alt="Merged PRs"/> <img src="https://img.shields.io/badge/Projects-23-8a5bff?style=flat-square" alt="Projects"/> <img src="https://img.shields.io/badge/Lines%20added-64k-00b4d8?style=flat-square" alt="Lines added"/> <img src="https://img.shields.io/badge/Median%20time%20to%20merge-0.7%20days-ff9f1c?style=flat-square" alt="Median time to merge"/> <img src="https://img.shields.io/badge/Maintainers-19-ff4df0?style=flat-square" alt="Maintainers"/>
+<img src="https://img.shields.io/badge/Merged%20PRs-84-2ea44f?style=flat-square" alt="Merged PRs"/> <img src="https://img.shields.io/badge/Projects-23-8a5bff?style=flat-square" alt="Projects"/> <img src="https://img.shields.io/badge/Lines%20added-65k-00b4d8?style=flat-square" alt="Lines added"/> <img src="https://img.shields.io/badge/Median%20time%20to%20merge-0.7%20days-ff9f1c?style=flat-square" alt="Median time to merge"/> <img src="https://img.shields.io/badge/Maintainers-19-ff4df0?style=flat-square" alt="Maintainers"/>
 
-**Language mix of my PRs:** Java 44% · Python 21% · TypeScript 8% · V 7% · Jupyter 5%
+**Language mix of my PRs:** Java 47% · Python 20% · TypeScript 8% · V 7% · Jupyter 5%
 
-**Merged into:** [selenium-boot](https://github.com/seleniumboot/selenium-boot) (16 PRs) · [selenium-boot-migrator](https://github.com/seleniumboot/selenium-boot-migrator) (8 PRs) · [who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) (6 PRs) · [cpa-templates](https://github.com/Create-Python-App/cpa-templates) (5 PRs) · [viltrum](https://github.com/Tuntii/viltrum) (4 PRs) · [ckan](https://github.com/ckan/ckan) 5.2k★ · [kana-dojo](https://github.com/lingdojo/kana-dojo) 4k★ · [AssetOpsBench](https://github.com/IBM/AssetOpsBench) 2.6k★
+**Merged into:** [selenium-boot](https://github.com/seleniumboot/selenium-boot) (18 PRs) · [who-would-build-a-kernel-in-java](https://github.com/JackFurton/who-would-build-a-kernel-in-java) (9 PRs) · [selenium-boot-migrator](https://github.com/seleniumboot/selenium-boot-migrator) (8 PRs) · [cpa-templates](https://github.com/Create-Python-App/cpa-templates) (5 PRs) · [viltrum](https://github.com/Tuntii/viltrum) (4 PRs) · [ckan](https://github.com/ckan/ckan) 5.2k★ · [kana-dojo](https://github.com/lingdojo/kana-dojo) 4k★ · [AssetOpsBench](https://github.com/IBM/AssetOpsBench) 2.6k★
 
 <sub>Signed certificate, <a href="https://pushpak-jaiswal.github.io/OSS-Proof/#/verify/PUSHPAK-JAISWAL">verify it yourself</a></sub>
 
@@ -117,38 +117,38 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/ML_LAB">🧪 ML_LAB</a></b><br>
-ML Lab is a comprehensive learning repository containing practical machine learning implementations, algorithm tutori...<br>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/ML_LAB?style=flat-square&logo=github" alt="stars"/>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/OSS-Proof">🌱 OSS-Proof</a></b><br>
-Verifiable open source contribution grades for developers. Badge and certificate for your GitHub profile, no database...<br>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/OSS-Proof?style=flat-square&logo=github" alt="stars"/>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/DBATU-CP">🚀 DBATU-CP</a></b><br>
+<b><a href="https://github.com/PUSHPAK-JAISWAL/DBATU-CP">🔬 DBATU-CP</a></b><br>
 This repository consists of Archive of DBATU COMPETITIVE PROGRAMMING LAB solution in multiple languages making with C...<br>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/DBATU-CP?style=flat-square&logo=github" alt="stars"/>
 </td>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/neetcode-gpt">🎯 neetcode-gpt</a></b><br>
-GPT built from scratch — assembled from my NeetCode ML course submissions<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/neetcode-gpt?style=flat-square&logo=github" alt="stars"/>
+<b><a href="https://github.com/PUSHPAK-JAISWAL/GATE-PAPERS">🛠️ GATE-PAPERS</a></b><br>
+THIS IS A EASIER WAY TO ALWAYS HAVE ACCESS TO GATE PAPERS<br>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/GATE-PAPERS?style=flat-square&logo=github" alt="stars"/>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/CyberMaze-3D">🎮 CyberMaze-3D</a></b><br>
-This is the GAME to make people go out of there houses and Touch some grass <br>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/CyberMaze-3D?style=flat-square&logo=github" alt="stars"/>
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/PUSHPAK-JAISWAL/AgroML-Hub">🎮 AgroML-Hub</a></b><br>
+<b><a href="https://github.com/PUSHPAK-JAISWAL/AgroML-Hub">🧠 AgroML-Hub</a></b><br>
 AgroML-Hub is a comparative machine learning platform for agricultural datasets (mushroom, forest, and seeds) featuri...<br>
 <img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/AgroML-Hub?style=flat-square&logo=github" alt="stars"/>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/Scout">🌱 Scout</a></b><br>
+Single-file desktop app for finding GitHub issues you can actually do. Written in V.<br>
+<img src="https://img.shields.io/badge/V-5D87BF?style=flat-square&logo=v&logoColor=white" alt="V"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/Scout?style=flat-square&logo=github" alt="stars"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/Tip-Calculator">⚡ Tip-Calculator</a></b><br>
+A small hospitality calculator in three surfaces that share the same cream, espresso, and copper design:<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/Tip-Calculator?style=flat-square&logo=github" alt="stars"/>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/PUSHPAK-JAISWAL/ML_LAB">🧠 ML_LAB</a></b><br>
+ML Lab is a comprehensive learning repository containing practical machine learning implementations, algorithm tutori...<br>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook"/> <img src="https://img.shields.io/github/stars/PUSHPAK-JAISWAL/ML_LAB?style=flat-square&logo=github" alt="stars"/>
 </td>
 </tr>
 </table>
@@ -184,7 +184,7 @@ AgroML-Hub is a comparative machine learning platform for agricultural datasets 
 
 <div align="center">
 
-<sub>Thanks for stopping by. Let's learn, build and grow together. 🚀 &nbsp;·&nbsp; auto-updated 2026-12-08</sub>
+<sub>Thanks for stopping by. Let's learn, build and grow together. 🚀 &nbsp;·&nbsp; auto-updated 2026-12-09</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="" width="100%"/>
 
