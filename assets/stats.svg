@@ -18,7 +18,7 @@
 </style>
 <rect x=".5" y=".5" width="419" height="244" rx="10" fill="url(#bg)" stroke="#2f3350"/>
 <text x="22" y="32" class="t">Pushpak's GitHub Stats</text>
-<g class="fade" style="animation-delay:0ms"><circle cx="30" cy="57" r="4.5" fill="#e3b341"/><text x="46" y="62" class="l">Total stars earned</text><text x="398" y="62" class="v" text-anchor="end">30</text></g>
+<g class="fade" style="animation-delay:0ms"><circle cx="30" cy="57" r="4.5" fill="#e3b341"/><text x="46" y="62" class="l">Total stars earned</text><text x="398" y="62" class="v" text-anchor="end">37</text></g>
 <g class="fade" style="animation-delay:90ms"><circle cx="30" cy="82" r="4.5" fill="#38bdae"/><text x="46" y="87" class="l">Commits (past year)</text><text x="398" y="87" class="v" text-anchor="end">7.7k</text></g>
 <g class="fade" style="animation-delay:180ms"><circle cx="30" cy="107" r="4.5" fill="#bf91f3"/><text x="46" y="112" class="l">Pull requests</text><text x="398" y="112" class="v" text-anchor="end">335</text></g>
 <g class="fade" style="animation-delay:270ms"><circle cx="30" cy="132" r="4.5" fill="#8a5bff"/><text x="46" y="137" class="l">Merged pull requests</text><text x="398" y="137" class="v" text-anchor="end">313</text></g>
