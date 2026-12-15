@@ -15,26 +15,26 @@
       "bio": null,
       "company": "@TechAmigo2k25",
       "website": "https://pushpak-jaiswal.github.io/portfolio-website/",
-      "followers": 30,
+      "followers": 31,
       "following": 24,
       "publicRepos": 84,
       "orgs": [],
       "topOwn": [
         {
-          "repo": "PUSHPAK-JAISWAL/AgroML-Hub",
-          "stars": 4,
-          "description": "AgroML-Hub is a comparative machine learning platform for agricultural datasets (mushroom, forest, and seeds) featuring Random Forest, XGBoo",
-          "language": "Jupyter Notebook"
-        },
-        {
           "repo": "PUSHPAK-JAISWAL/OSS-Proof",
-          "stars": 3,
+          "stars": 20,
           "description": "Verifiable open source contribution grades for developers. Badge and certificate for your GitHub profile, no database, built on GitHub Actio",
           "language": "JavaScript"
         },
         {
+          "repo": "PUSHPAK-JAISWAL/AgroML-Hub",
+          "stars": 5,
+          "description": "AgroML-Hub is a comparative machine learning platform for agricultural datasets (mushroom, forest, and seeds) featuring Random Forest, XGBoo",
+          "language": "Jupyter Notebook"
+        },
+        {
           "repo": "PUSHPAK-JAISWAL/ML_LAB",
-          "stars": 3,
+          "stars": 4,
           "description": "ML Lab is a comprehensive learning repository containing practical machine learning implementations, algorithm tutorials, data processing sc",
           "language": "Jupyter Notebook"
         },
@@ -59,32 +59,32 @@
       ]
     },
     "activity": {
-      "commitsLastYear": 1543,
-      "prsLastYear": 229,
+      "commitsLastYear": 1562,
+      "prsLastYear": 235,
       "reviewsLastYear": 236,
       "issuesLastYear": 189,
-      "privateLastYear": 6069,
+      "privateLastYear": 6048,
       "reviewsGiven": 177,
       "issuesOpened": 52
     },
     "country": "India",
     "countryCode": "IN",
     "accountCreatedAt": "2023-10-29T15:14:59Z",
-    "issuedAt": "2026-12-09T06:42:30.811Z",
-    "score": 66.6,
+    "issuedAt": "2026-12-15T23:17:05.179Z",
+    "score": 67,
     "grade": "B",
     "gradeLabel": "Solid",
     "breakdown": {
-      "impact": 33,
+      "impact": 33.2,
       "breadth": 18.9,
       "consistency": 8.9,
-      "trust": 5.8
+      "trust": 6
     },
     "counts": {
-      "mergedFound": 84,
-      "outsideOwnRepos": 84,
-      "sampled": 84,
-      "counted": 65,
+      "mergedFound": 88,
+      "outsideOwnRepos": 88,
+      "sampled": 88,
+      "counted": 69,
       "selfMerged": 19,
       "unverifiable": 0,
       "repos": 23,
@@ -97,17 +97,17 @@
     "languages": [
       {
         "name": "Java",
-        "weight": 53.7,
-        "share": 46.8,
-        "prs": 43,
+        "weight": 59.2,
+        "share": 49.2,
+        "prs": 47,
         "repos": 11,
         "own": 4,
         "color": "#b07219"
       },
       {
         "name": "Python",
-        "weight": 22.6,
-        "share": 19.7,
+        "weight": 22.5,
+        "share": 18.7,
         "prs": 16,
         "repos": 9,
         "own": 2,
@@ -116,7 +116,7 @@
       {
         "name": "TypeScript",
         "weight": 8.6,
-        "share": 7.5,
+        "share": 7.2,
         "prs": 3,
         "repos": 3,
         "own": 9,
@@ -124,8 +124,8 @@
       },
       {
         "name": "V",
-        "weight": 7.5,
-        "share": 6.5,
+        "weight": 7.8,
+        "share": 6.4,
         "prs": 5,
         "repos": 2,
         "own": 2,
@@ -134,7 +134,7 @@
       {
         "name": "Jupyter Notebook",
         "weight": 5.2,
-        "share": 4.5,
+        "share": 4.3,
         "prs": 3,
         "repos": 1,
         "own": 2,
@@ -142,8 +142,8 @@
       },
       {
         "name": "HTML",
-        "weight": 4.5,
-        "share": 4,
+        "weight": 4.6,
+        "share": 3.8,
         "prs": 0,
         "repos": 0,
         "own": 10,
@@ -151,8 +151,8 @@
       },
       {
         "name": "JavaScript",
-        "weight": 4.4,
-        "share": 3.8,
+        "weight": 4.3,
+        "share": 3.6,
         "prs": 1,
         "repos": 1,
         "own": 4,
@@ -160,7 +160,7 @@
       },
       {
         "name": "CSS",
-        "weight": 1.9,
+        "weight": 2,
         "share": 1.7,
         "prs": 0,
         "repos": 0,
@@ -170,7 +170,7 @@
       {
         "name": "C++",
         "weight": 1.6,
-        "share": 1.4,
+        "share": 1.3,
         "prs": 1,
         "repos": 1,
         "own": 1,
@@ -179,7 +179,7 @@
       {
         "name": "C",
         "weight": 1.2,
-        "share": 1.1,
+        "share": 1,
         "prs": 0,
         "repos": 0,
         "own": 1,
@@ -197,7 +197,7 @@
       {
         "name": "Shell",
         "weight": 0.9,
-        "share": 0.8,
+        "share": 0.7,
         "prs": 0,
         "repos": 0,
         "own": 1,
@@ -240,11 +240,11 @@
         "color": "#b2b7f8"
       }
     ],
-    "lastMergedAt": "2026-12-08T15:36:08Z",
+    "lastMergedAt": "2026-12-14T13:32:12Z",
     "repos": [
       {
         "repo": "ckan/ckan",
-        "stars": 5174,
+        "stars": 5175,
         "language": "Python",
         "class": "external",
         "prs": 1,
@@ -254,7 +254,7 @@
         "ownerType": "Organization",
         "description": "CKAN is an open-source DMS (data management system) for powering data hubs and data portals. CKAN makes it easy to publish, share and use da",
         "license": "NOASSERTION",
-        "forks": 2127,
+        "forks": 2129,
         "list": [
           {
             "number": 9560,
@@ -268,7 +268,7 @@
       },
       {
         "repo": "lingdojo/kana-dojo",
-        "stars": 3982,
+        "stars": 3998,
         "language": "TypeScript",
         "class": "external",
         "prs": 1,
@@ -278,7 +278,7 @@
         "ownerType": "Organization",
         "description": "Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginn",
         "license": "AGPL-3.0",
-        "forks": 4105,
+        "forks": 4161,
         "list": [
           {
             "number": 31004,
@@ -291,8 +291,8 @@
         ]
       },
       {
-        "repo": "IBM/AssetOpsBench",
-        "stars": 2578,
+        "repo": "ibm-opensource/AssetOpsBench",
+        "stars": 2592,
         "language": "Python",
         "class": "external",
         "prs": 3,
@@ -302,12 +302,12 @@
         "ownerType": "Organization",
         "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for In",
         "license": "Apache-2.0",
-        "forks": 386,
+        "forks": 396,
         "list": [
           {
             "number": 54,
             "title": "Fixed Git pull and Git Clone issues for windows",
-            "url": "https://github.com/IBM/AssetOpsBench/pull/54",
+            "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/54",
             "mergedAt": "2025-09-23T03:10:09Z",
             "mergedBy": "DhavalRepo18",
             "lines": 0
@@ -315,7 +315,7 @@
           {
             "number": 26,
             "title": "Added validation and general scenarios class using pydantic",
-            "url": "https://github.com/IBM/AssetOpsBench/pull/26",
+            "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/26",
             "mergedAt": "2025-08-21T13:20:20Z",
             "mergedBy": "DhavalRepo18",
             "lines": 144
@@ -323,7 +323,7 @@
           {
             "number": 24,
             "title": "Added MetaData",
-            "url": "https://github.com/IBM/AssetOpsBench/pull/24",
+            "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/24",
             "mergedAt": "2025-08-15T04:13:30Z",
             "mergedBy": "DhavalRepo18",
             "lines": 213
@@ -332,7 +332,7 @@
       },
       {
         "repo": "jonathanwvd/awesome-industrial-datasets",
-        "stars": 657,
+        "stars": 660,
         "language": null,
         "class": "external",
         "prs": 1,
@@ -366,7 +366,7 @@
         "ownerType": "User",
         "description": null,
         "license": "MIT",
-        "forks": 804,
+        "forks": 803,
         "list": [
           {
             "number": 500,
@@ -404,7 +404,7 @@
       },
       {
         "repo": "TanbirRamim/open-source-radar",
-        "stars": 73,
+        "stars": 78,
         "language": "JavaScript",
         "class": "external",
         "prs": 1,
@@ -414,7 +414,7 @@
         "ownerType": "User",
         "description": "Good first issues you can start today: unclaimed beginner issues from active open source projects, by language and topic, refreshed every 12",
         "license": "MIT",
-        "forks": 154,
+        "forks": 169,
         "list": [
           {
             "number": 106,
@@ -428,7 +428,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 58,
+        "stars": 67,
         "language": "V",
         "class": "external",
         "prs": 4,
@@ -476,7 +476,7 @@
       },
       {
         "repo": "intel/dokimi",
-        "stars": 50,
+        "stars": 51,
         "language": "Python",
         "class": "external",
         "prs": 1,
@@ -527,15 +527,31 @@
         "stars": 19,
         "language": "Java",
         "class": "external",
-        "prs": 18,
-        "lines": 7466,
+        "prs": 20,
+        "lines": 8444,
         "first": "2026-10-10T17:37:25Z",
-        "last": "2026-12-08T15:36:08Z",
+        "last": "2026-12-14T13:32:12Z",
         "ownerType": "Organization",
         "description": "The Spring Boot of Selenium — conventions and sensible defaults for Java test automation, without hiding WebDriver.",
         "license": "Apache-2.0",
-        "forks": 26,
+        "forks": 27,
         "list": [
+          {
+            "number": 309,
+            "title": "refactor(reporting): extract DashboardSectionBuilder from HtmlReportG…",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/309",
+            "mergedAt": "2026-12-14T13:32:12Z",
+            "mergedBy": "shossain786",
+            "lines": 475
+          },
+          {
+            "number": 307,
+            "title": "refactor(reporting): extract FailureReportBuilder and point tests at …",
+            "url": "https://github.com/seleniumboot/selenium-boot/pull/307",
+            "mergedAt": "2026-12-11T15:44:43Z",
+            "mergedBy": "shossain786",
+            "lines": 503
+          },
           {
             "number": 306,
             "title": "refactor(reporting): extract TimelineSectionBuilder and ReportHistory…",
@@ -694,7 +710,7 @@
         "ownerType": "User",
         "description": "Transactional Outbox Pattern for Java: reliable, ordered event delivery from PostgreSQL to Kafka, with Spring Boot autoconfiguration. No CDC",
         "license": "Apache-2.0",
-        "forks": 14,
+        "forks": 17,
         "list": [
           {
             "number": 18,
@@ -711,15 +727,31 @@
         "stars": 8,
         "language": "Java",
         "class": "team",
-        "prs": 9,
-        "lines": 1014,
+        "prs": 11,
+        "lines": 1462,
         "first": "2026-11-11T02:07:41Z",
-        "last": "2026-12-08T03:04:28Z",
+        "last": "2026-12-12T01:56:42Z",
         "ownerType": "User",
         "description": "business casual",
         "license": "GPL-2.0",
         "forks": 22,
         "list": [
+          {
+            "number": 367,
+            "title": "feat: ci paralle-suites",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/367",
+            "mergedAt": "2026-12-12T01:56:42Z",
+            "mergedBy": "JackFurton",
+            "lines": 219
+          },
+          {
+            "number": 362,
+            "title": "Feat: Added Java.util.Optional Impl",
+            "url": "https://github.com/JackFurton/who-would-build-a-kernel-in-java/pull/362",
+            "mergedAt": "2026-12-10T23:27:25Z",
+            "mergedBy": "JackFurton",
+            "lines": 229
+          },
           {
             "number": 349,
             "title": "feat-date-cmos",
@@ -806,7 +838,7 @@
         "ownerType": "Organization",
         "description": null,
         "license": "MIT",
-        "forks": 7,
+        "forks": 6,
         "list": [
           {
             "number": 244,
@@ -1022,7 +1054,7 @@
         "ownerType": "User",
         "description": "A lightweight terminal-base Java application that helps users manage personal finances using the 50/30/20 budgeting rule. Features transacti",
         "license": "MIT",
-        "forks": 12,
+        "forks": 13,
         "list": [
           {
             "number": 13,
@@ -1228,20 +1260,20 @@
       },
       {
         "month": "2026-12",
-        "prs": 5
+        "prs": 9
       }
     ],
     "stats": {
-      "additions": 64755,
-      "deletions": 2409,
-      "filesChanged": 359,
-      "medianDaysToMerge": 0.7,
+      "additions": 65634,
+      "deletions": 2956,
+      "filesChanged": 374,
+      "medianDaysToMerge": 0.8,
       "maintainers": 19,
       "orgProjects": 11,
       "userProjects": 12,
       "licenses": [
-        "GPL-2.0",
         "Apache-2.0",
+        "GPL-2.0",
         "MIT",
         "NOASSERTION",
         "AGPL-3.0"
@@ -1250,7 +1282,7 @@
     "evidence": [
       {
         "repo": "ckan/ckan",
-        "stars": 5174,
+        "stars": 5175,
         "language": "Python",
         "class": "external",
         "number": 9560,
@@ -1262,7 +1294,7 @@
       },
       {
         "repo": "lingdojo/kana-dojo",
-        "stars": 3982,
+        "stars": 3998,
         "language": "TypeScript",
         "class": "external",
         "number": 31004,
@@ -1273,44 +1305,44 @@
         "lines": 29
       },
       {
-        "repo": "IBM/AssetOpsBench",
-        "stars": 2578,
+        "repo": "ibm-opensource/AssetOpsBench",
+        "stars": 2592,
         "language": "Python",
         "class": "external",
         "number": 54,
         "title": "Fixed Git pull and Git Clone issues for windows",
-        "url": "https://github.com/IBM/AssetOpsBench/pull/54",
+        "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/54",
         "mergedAt": "2025-09-23T03:10:09Z",
         "mergedBy": "DhavalRepo18",
         "lines": 0
       },
       {
-        "repo": "IBM/AssetOpsBench",
-        "stars": 2578,
+        "repo": "ibm-opensource/AssetOpsBench",
+        "stars": 2592,
         "language": "Python",
         "class": "external",
         "number": 26,
         "title": "Added validation and general scenarios class using pydantic",
-        "url": "https://github.com/IBM/AssetOpsBench/pull/26",
+        "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/26",
         "mergedAt": "2025-08-21T13:20:20Z",
         "mergedBy": "DhavalRepo18",
         "lines": 144
       },
       {
-        "repo": "IBM/AssetOpsBench",
-        "stars": 2578,
+        "repo": "ibm-opensource/AssetOpsBench",
+        "stars": 2592,
         "language": "Python",
         "class": "external",
         "number": 24,
         "title": "Added MetaData",
-        "url": "https://github.com/IBM/AssetOpsBench/pull/24",
+        "url": "https://github.com/ibm-opensource/AssetOpsBench/pull/24",
         "mergedAt": "2025-08-15T04:13:30Z",
         "mergedBy": "DhavalRepo18",
         "lines": 213
       },
       {
         "repo": "jonathanwvd/awesome-industrial-datasets",
-        "stars": 657,
+        "stars": 660,
         "language": null,
         "class": "external",
         "number": 5,
@@ -1346,7 +1378,7 @@
       },
       {
         "repo": "TanbirRamim/open-source-radar",
-        "stars": 73,
+        "stars": 78,
         "language": "JavaScript",
         "class": "external",
         "number": 106,
@@ -1358,7 +1390,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 58,
+        "stars": 67,
         "language": "V",
         "class": "external",
         "number": 131,
@@ -1370,7 +1402,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 58,
+        "stars": 67,
         "language": "V",
         "class": "external",
         "number": 130,
@@ -1382,7 +1414,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 58,
+        "stars": 67,
         "language": "V",
         "class": "external",
         "number": 66,
@@ -1394,7 +1426,7 @@
       },
       {
         "repo": "Tuntii/viltrum",
-        "stars": 58,
+        "stars": 67,
         "language": "V",
         "class": "external",
         "number": 62,
@@ -1406,7 +1438,7 @@
       },
       {
         "repo": "intel/dokimi",
-        "stars": 50,
+        "stars": 51,
         "language": "Python",
         "class": "external",
         "number": 693,
@@ -1431,5 +1463,5 @@
     ],
     "store": "profile"
   },
-  "signature": "7f1fd379e862f1b5b6da10674513d284068b5808ecf0e249ca178b17067cb9b42cfbd721946a5129ed05226f9d3b508279cc01fba1047a3b03bdc9f27679e70f"
+  "signature": "6ac0642dbdaf8f55f77c0960904c381563c3c424ae8754d64ad5c3dadb8ae838383e345f8113a26052c8dc5367aa7fced98f2f812f692e66e1125ab1e1e6cb07"
 }
